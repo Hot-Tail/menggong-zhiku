@@ -1,33 +1,33 @@
-/* 孟工智库 · 2 号版：DSH（DeepSeek Harness）色号体系 —— 2026-11-30 孟工定
-   1 号=TDesign 配色（commit 3094067 可回退）；2 号=同结构换 harness 色，字体字号不动。
-   token 来源：harness 页 CSS 变量实测值；语义挂载按 Starlight v0.43 机制：
-   :root = 浅色，[data-theme='dark'] = 暗色；--sl-color-white/black 保持原生定义（勿自定义，
-   其语义是「正文区对比前景/背景」而非字面白色——2026-11-30 四轮白字之谜根因）。 */
+/* 孟工智库 · 2 号正身：DSH ui-theme 插件同款绿色（2026-11-30 孟工定「与当前 DSH 插件配置的颜色一致」）
+   token 实测来源：app.asar 解包 dsh-client-ui-theme/src/styles/design-platform.css（DSW 设计体系，非目测）
+   --dsw-static-green-100/400/500/900 = rgb(230,250,237)/rgb(78,209,126)/rgb(34,197,94)/rgb(35,60,44)
+   --dsw-static-neutral-bluish-00/950 = rgb(255,255,255)/rgb(21,21,23)
+   Starlight 语义挂载：:root=浅色，[data-theme='dark']=暗色；--sl-color-white/black 勿自定义 */
 
 :root {
-	--sl-color-bg: #f9f8f8;
+	--sl-color-bg: #e6faed; /* green-100 界面泛绿底 */
 	--sl-color-bg-accent: #ffffff;
-	--sl-color-bg-inline-code: rgba(0, 0, 0, 0.05);
-	--sl-color-fg: #1e232c;
-	--sl-color-fg-muted: rgba(0, 0, 0, 0.65);
-	--sl-color-border: rgba(0, 0, 0, 0.1);
-	--sl-color-accent: #4d6bfe;
-	--sl-color-accent-high: #3a65c2;
-	--sl-color-accent-low: #eef1ff;
-	--sl-color-text-accent: #3451b2;
+	--sl-color-bg-inline-code: rgba(35, 60, 44, 0.06);
+	--sl-color-fg: #233c2c; /* green-900 深墨绿字 */
+	--sl-color-fg-muted: rgba(35, 60, 44, 0.62);
+	--sl-color-border: rgba(35, 60, 44, 0.14);
+	--sl-color-accent: #22c55e; /* green-500 主绿 */
+	--sl-color-accent-high: #4ed17e; /* green-400 */
+	--sl-color-accent-low: #e5f8ec; /* green-500-a12 */
+	--sl-color-text-accent: #1f8a47;
 }
 
 [data-theme='dark'] {
-	--sl-color-bg: #0a0a0a;
-	--sl-color-bg-accent: #141414;
-	--sl-color-bg-inline-code: rgba(0, 0, 0, 0.35);
-	--sl-color-fg: #ffffff;
-	--sl-color-fg-muted: hsla(0, 0%, 100%, 0.56);
-	--sl-color-border: hsla(0, 0%, 100%, 0.1);
-	--sl-color-accent: #6799fe;
-	--sl-color-accent-high: #a5c4ff;
-	--sl-color-accent-low: #16233f;
-	--sl-color-text-accent: #6799fe;
+	--sl-color-bg: #151517; /* neutral-bluish-950 */
+	--sl-color-bg-accent: #1b1b1c; /* neutral-bluish-900 */
+	--sl-color-bg-inline-code: rgba(255, 255, 255, 0.08);
+	--sl-color-fg: rgba(255, 255, 255, 0.9);
+	--sl-color-fg-muted: rgba(255, 255, 255, 0.55);
+	--sl-color-border: rgba(255, 255, 255, 0.14);
+	--sl-color-accent: #4ed17e; /* green-400 暗色提亮 */
+	--sl-color-accent-high: #b7ecd0;
+	--sl-color-accent-low: rgba(34, 197, 94, 0.15);
+	--sl-color-text-accent: #4ed17e;
 }
 
 body {
@@ -35,10 +35,10 @@ body {
 		"PingFang SC", "Microsoft YaHei", -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
 
-/* 侧栏当前页高亮（harness 色号：浅色 accent-low 底 + text-accent 字；暗色走变量） */
+/* 侧栏当前页高亮（DSW 同款：green-500-a12 底 + green-900 字；暗色走变量） */
 nav.sidebar a[aria-current='page'] {
-	background-color: #eef1ff !important;
-	color: #3451b2 !important;
+	background-color: #e5f8ec !important;
+	color: #233c2c !important;
 	font-weight: 600;
 }
 
