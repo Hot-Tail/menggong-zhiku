@@ -18,9 +18,11 @@ export default defineConfig({
 			description: 'AI 部署 / 避坑 / 前沿雷达',
 			components: {
 				Footer: './src/components/Footer.astro',
+				SiteTitle: './src/components/SiteTitle.astro',
 			},
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/Hot-Tail/menggong-zhiku' }],
 			sidebar: [
+				{ label: '服务与能力', items: [{ autogenerate: { directory: 'services' } }] },
 				{ label: 'AI 部署指南', items: [{ autogenerate: { directory: 'ai-deployment' } }] },
 				{ label: '避坑手册', items: [{ autogenerate: { directory: 'pitfalls' } }] },
 				{ label: '前沿雷达', items: [{ autogenerate: { directory: 'radar' } }] },

@@ -1,98 +1,139 @@
 ---
-// 自定义首页：复刻旧 index.html 结构 + DeepSeek Harness 官方配色
-// 内容一比一保留旧版文案；备案 footer 贴底、字号加大
+// 孟工智库首页 · TDesign 风格（腾讯开源设计系统 token）· 浅色官网风
+// 服务目录：数据整理与自动化处理（线上）+ 电视优化（经验展示·限本地亲友）
 ---
 <!DOCTYPE html>
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>孟工智库</title>
-    <meta name="description" content="17 年弱电工程师视角的 AI 实战知识库——AI 部署 / 避坑手册 / 前沿雷达。" />
+    <title>孟工智库 — 17 年弱电工程经验 × AI 自动化管线</title>
+    <meta name="description" content="工程判断力定标准，AI 管线拼交付。数据整理与自动化处理、电视优化经验服务，首次需求免费评估。" />
     <style>
       * { margin: 0; padding: 0; box-sizing: border-box; }
       html, body { height: 100%; }
       body {
-        font-family: "DM Sans", -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-        background: #0a0a0a;
-        color: #ffffff;
+        font-family: "PingFang SC", "Microsoft YaHei", -apple-system, "Helvetica Neue", Arial, sans-serif;
+        background: #ffffff;
+        color: rgba(0, 0, 0, 0.9);
         display: flex;
         flex-direction: column;
         min-height: 100vh;
       }
-      .main {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        padding: 3rem 1.5rem;
+      a { text-decoration: none; color: inherit; }
+      .nav {
+        display: flex; align-items: center; justify-content: space-between;
+        padding: 0 2.5rem; height: 64px;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        position: sticky; top: 0; background: #ffffff; z-index: 10;
+      }
+      .logo { font-size: 0.95rem; color: rgba(0, 0, 0, 0.7); }
+      .logo:hover { color: #0052d9; }
+      .nav-links { display: flex; gap: 2rem; font-size: 0.95rem; color: rgba(0, 0, 0, 0.7); }
+      .nav-links a:hover { color: #0052d9; }
+      .hero {
         text-align: center;
+        padding: 5.5rem 1.5rem 4rem;
+        background: linear-gradient(180deg, #f3f7ff 0%, #ffffff 100%);
       }
-      .brand {
-        font-size: 2.6rem;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        margin-bottom: 1.1rem;
-        color: #ffffff;
+      .hero h1 { font-size: 2.6rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 1.1rem; }
+      .hero h1 em { font-style: normal; color: #0052d9; }
+      .hero p.sub { font-size: 1.15rem; color: rgba(0, 0, 0, 0.6); margin-bottom: 2.4rem; }
+      .hero .cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+      .btn {
+        display: inline-block; padding: 0.75rem 2.4rem; border-radius: 6px;
+        font-size: 1rem; transition: all 0.2s;
       }
-      .divider {
-        width: 48px;
-        height: 3px;
-        background: #6799fe;
-        border-radius: 2px;
-        margin: 0 auto 1.4rem;
+      .btn-primary { background: #0052d9; color: #ffffff; }
+      .btn-primary:hover { background: #266fe8; }
+      .btn-ghost { border: 1px solid #0052d9; color: #0052d9; background: #ffffff; }
+      .btn-ghost:hover { background: #ecf2fe; }
+      .cards {
+        display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;
+        padding: 2.5rem 1.5rem 3.5rem; max-width: 1080px; margin: 0 auto; width: 100%;
       }
-      .status {
-        font-size: 1.5rem;
-        font-weight: 500;
-        color: #6799fe;
-        margin-bottom: 1.3rem;
+      .card {
+        flex: 1 1 320px; max-width: 480px;
+        border: 1px solid rgba(0, 0, 0, 0.08); border-radius: 9px;
+        padding: 1.8rem 1.6rem; background: #ffffff;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+        text-align: left;
       }
-      .desc {
-        font-size: 1.05rem;
-        color: hsla(0, 0%, 100%, 0.56);
-        max-width: 30em;
-        line-height: 2;
+      .card:hover { box-shadow: 0 4px 16px rgba(0, 82, 217, 0.1); border-color: #b5c7ff; }
+      .card h3 { font-size: 1.15rem; margin-bottom: 0.9rem; color: rgba(0, 0, 0, 0.9); }
+      .card ul { list-style: none; }
+      .card li {
+        font-size: 0.95rem; color: rgba(0, 0, 0, 0.65); line-height: 1.9;
+        padding-left: 1.1em; position: relative;
+      }
+      .card li::before { content: "·"; position: absolute; left: 0; color: #0052d9; font-weight: 700; }
+      .card .tag {
+        display: inline-block; font-size: 0.78rem; color: #0052d9; background: #ecf2fe;
+        border-radius: 3px; padding: 0.15rem 0.55rem; margin-bottom: 0.8rem;
+      }
+      .strip {
+        background: #ecf2fe; color: #0052d9; text-align: center;
+        padding: 0.9rem 1.5rem; font-size: 1rem;
       }
       .footer {
-        border-top: 1px solid hsla(0, 0%, 100%, 0.1);
-        background: #0a0a0a;
-        padding: 1.1rem 1.5rem;
-        text-align: center;
-        font-size: 14px;
-        color: hsla(0, 0%, 100%, 0.56);
-        line-height: 1.9;
+        margin-top: auto; border-top: 1px solid rgba(0, 0, 0, 0.08);
+        background: #fafafa; padding: 1.2rem 1.5rem;
+        text-align: center; font-size: 13.5px; color: rgba(0, 0, 0, 0.45); line-height: 2;
       }
-      .footer-inner {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
-        gap: 0.75rem;
-      }
-      .footer a {
-        color: hsla(0, 0%, 100%, 0.56);
-        text-decoration: none;
-      }
-      .footer a:hover {
-        color: #6799fe;
-        text-decoration: underline;
+      .footer-inner { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem; }
+      .footer a { color: rgba(0, 0, 0, 0.45); }
+      .footer a:hover { color: #0052d9; }
+      @media (max-width: 640px) {
+        .nav-links { display: none; }
+        .hero h1 { font-size: 1.9rem; }
       }
     </style>
   </head>
   <body>
-    <div class="main">
-      <div class="brand">孟工智库</div>
-      <div class="divider"></div>
-      <div class="status">建设中</div>
-      <p class="desc">AI 部署 / 避坑 / 前沿雷达<br />内容陆续上线</p>
+    <div class="nav">
+      <a class="logo" href="/">首页</a>
+      <div class="nav-links">
+        <a href="/services/">服务与能力</a>
+        <a href="/radar/">前沿雷达</a>
+        <a href="/pitfalls/">避坑手册</a>
+      </div>
     </div>
+
+    <div class="hero">
+      <h1>17 年弱电工程经验 <em>×</em> AI 自动化管线</h1>
+      <p class="sub">工程判断力定标准，AI 管线拼交付——交付物以「可验证」为第一原则</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="/services/">查看服务与能力</a>
+        <a class="btn btn-ghost" href="/services/#数据整理与自动化处理线上服务">首次需求免费评估</a>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">线上服务</span>
+        <h3>数据整理与自动化处理</h3>
+        <ul>
+          <li>电商竞品数据整理 / 报表代做——附数据源清单与抽样核验表</li>
+          <li>公开数据采集脚本定制——合规边界前置说明</li>
+          <li>窄定制监控 + 定期报告——覆盖率与频率 SLA 白纸黑字</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">经验展示 · 限本地亲友</span>
+        <h3>电视优化</h3>
+        <ul>
+          <li>救砖 / 精简系统 / 极简桌面 / 电视运维</li>
+          <li>全流程实证：选型指南、工具链、SOP 齐备</li>
+          <li>咸阳西安本地自然需求，费用 500 元内</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="strip">首次需求免费评估：描述需求 → 可行性评估 → 报价确认 → 交付</div>
 
     <div class="footer">
       <div class="footer-inner">
-      <span>网站名称：孟工智库</span>
-      <span>域名：hottail.cn</span>
+      <span>© 2026 孟工智库</span>
       <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">陕ICP备2026029267号-1</a>
       <a target="_blank" rel="noopener noreferrer" href="https://beian.mps.gov.cn/#/query/webSearch?code=61048102000223">
         <img

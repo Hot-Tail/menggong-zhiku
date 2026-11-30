@@ -1,44 +1,48 @@
-/* 孟工智库 · DeepSeek Harness 官方配色体系（色值取自 harness 页 CSS 变量）
-   Starlight 变量映射：:root = 暗色（系统暗色时），[data-theme='light'] = 亮色（默认主视觉） */
+/* 孟工智库 · TDesign（腾讯开源设计系统）token 映射 —— 2026-11-30 定档「抄国内大厂设计结果」
+   token 来源：tdesign.tencent.com/design/token（公开文档值）
+   浅色=:root，暗色=[data-theme='dark']（Starlight v0.43 机制） */
 
-/* ---------- 暗色（harness dark：#0a0a0a 底 + #6799fe 蓝 + 白字） ---------- */
 :root {
-	--sl-color-bg: #0a0a0a;
-	--sl-color-bg-accent: #141414;
-	--sl-color-bg-inline-code: rgba(0, 0, 0, 0.35);
-	--sl-color-fg: #ffffff;
-	--sl-color-fg-muted: hsla(0, 0%, 100%, 0.56);
-	--sl-color-border: hsla(0, 0%, 100%, 0.1);
-	--sl-color-accent: #6799fe;
-	--sl-color-accent-high: #a5c4ff;
-	--sl-color-accent-low: #16233f;
-	--sl-color-text-accent: #6799fe;
-	--sl-color-white: #ffffff;
-	--sl-color-black: #0a0a0a;
-}
-
-/* ---------- 亮色（harness light：#f9f8f8 暖白底 + #4d6bfe 蓝 + #1e232c 字） ---------- */
-[data-theme='light'] {
-	--sl-color-bg: #f9f8f8;
-	--sl-color-bg-accent: #ffffff;
+	--sl-color-bg: #ffffff;
+	--sl-color-bg-accent: #f3f3f3;
 	--sl-color-bg-inline-code: rgba(0, 0, 0, 0.05);
-	--sl-color-fg: #1e232c;
-	--sl-color-fg-muted: rgba(0, 0, 0, 0.65);
-	--sl-color-border: rgba(0, 0, 0, 0.1);
-	--sl-color-accent: #4d6bfe;
-	--sl-color-accent-high: #3a65c2;
-	--sl-color-accent-low: #eef1ff;
-	--sl-color-text-accent: #3451b2;
+	--sl-color-fg: rgba(0, 0, 0, 0.9);
+	--sl-color-fg-muted: rgba(0, 0, 0, 0.6);
+	--sl-color-border: rgba(0, 0, 0, 0.12);
+	--sl-color-accent: #0052d9;
+	--sl-color-accent-high: #266fe8;
+	--sl-color-accent-low: #ecf2fe;
+	--sl-color-text-accent: #0052d9;
+	/* --sl-color-white/black 不自定义：Starlight 语义为「正文区对比前景/背景」，
+	   浅色模式下 white=深色——设成字面白色会导致标题白字（2026-11-30 四轮白字之谜根因） */
 }
 
-/* ---------- 全局细节（harness 字体栈与圆角） ---------- */
+[data-theme='dark'] {
+	--sl-color-bg: #181818;
+	--sl-color-bg-accent: #242424;
+	--sl-color-bg-inline-code: rgba(255, 255, 255, 0.08);
+	--sl-color-fg: rgba(255, 255, 255, 0.9);
+	--sl-color-fg-muted: rgba(255, 255, 255, 0.55);
+	--sl-color-border: rgba(255, 255, 255, 0.15);
+	--sl-color-accent: #4787ff;
+	--sl-color-accent-high: #8cb5ff;
+	--sl-color-accent-low: #1a2c4e;
+	--sl-color-text-accent: #4787ff;
+}
+
 body {
 	font-family:
-		"DM Sans", -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+		"PingFang SC", "Microsoft YaHei", -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
 
-.astro-code,
-starlight-code-block {
-	border-radius: 10px;
-	border: 1px solid var(--sl-color-border);
+/* 侧栏当前页高亮（TDesign 浅蓝底 + 品牌蓝字；暗色走变量） */
+nav.sidebar a[aria-current='page'] {
+	background-color: #ecf2fe !important;
+	color: #0052d9 !important;
+	font-weight: 600;
+}
+
+[data-theme='dark'] nav.sidebar a[aria-current='page'] {
+	background-color: var(--sl-color-accent-low) !important;
+	color: var(--sl-color-accent-high) !important;
 }
