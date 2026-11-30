@@ -1,6 +1,7 @@
 ---
-// 孟工智库首页 · DSW 设计体系（DSH ui-theme 插件 asar 实测 token）· 3 号字号版
+// 孟工智库首页 · DSW 设计体系（DSH ui-theme 插件 asar 实测 token）· 3.1 前景黑版
 // 字号刻度向大厂官网看齐：H1 52px / 副标 18px / 卡片标题 20px / 正文 14px / tag 12px
+// 前景规范：圈选前景（×/副标/按钮/tag/列表）改标准黑，绿色保留在底色/主按钮/hover 点缀
 // 服务目录：数据整理与自动化处理（线上）+ 电视优化（经验展示·限本地亲友）
 ---
 <!DOCTYPE html>
@@ -38,8 +39,8 @@
         background: linear-gradient(180deg, rgba(34, 197, 94, 0.08) 0%, #e6faed 100%);
       }
       .hero h1 { font-size: 3.25rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 1.25rem; }
-      .hero h1 em { font-style: normal; color: #22c55e; }
-      .hero p.sub { font-size: 1.125rem; color: rgba(35, 60, 44, 0.6); margin-bottom: 2.4rem; }
+      .hero h1 em { font-style: normal; color: #000000; }
+      .hero p.sub { font-size: 1.125rem; color: rgba(0, 0, 0, 0.8); margin-bottom: 2.4rem; }
       .hero .cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
       .btn {
         display: inline-block; padding: 0.75rem 2.4rem; border-radius: 6px;
@@ -47,8 +48,8 @@
       }
       .btn-primary { background: #22c55e; color: #ffffff; }
       .btn-primary:hover { background: #4ed17e; }
-      .btn-ghost { border: 1px solid #22c55e; color: #22c55e; background: transparent; }
-      .btn-ghost:hover { background: rgba(34, 197, 94, 0.12); }
+      .btn-ghost { border: 1px solid rgba(0, 0, 0, 0.85); color: #000000; background: transparent; }
+      .btn-ghost:hover { background: rgba(0, 0, 0, 0.06); }
       .cards {
         display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;
         padding: 2.5rem 1.5rem 3.5rem; max-width: 1080px; margin: 0 auto; width: 100%;
@@ -61,15 +62,15 @@
         text-align: left;
       }
       .card:hover { box-shadow: 0 4px 16px rgba(34, 197, 94, 0.18); border-color: #4ed17e; }
-      .card h3 { font-size: 1.25rem; margin-bottom: 0.9rem; color: rgba(35, 60, 44, 0.9); }
+      .card h3 { font-size: 1.25rem; margin-bottom: 0.9rem; color: rgba(0, 0, 0, 0.9); }
       .card ul { list-style: none; }
       .card li {
-        font-size: 0.875rem; color: rgba(35, 60, 44, 0.65); line-height: 1.75;
+        font-size: 0.875rem; color: rgba(0, 0, 0, 0.8); line-height: 1.75;
         padding-left: 1.1em; position: relative;
       }
-      .card li::before { content: "·"; position: absolute; left: 0; color: #22c55e; font-weight: 700; }
+      .card li::before { content: "·"; position: absolute; left: 0; color: #000000; font-weight: 700; }
       .card .tag {
-        display: inline-block; font-size: 0.75rem; color: #166534; background: rgba(34, 197, 94, 0.12);
+        display: inline-block; font-size: 0.75rem; color: #000000; background: rgba(34, 197, 94, 0.12);
         border-radius: 3px; padding: 0.15rem 0.55rem; margin-bottom: 0.8rem;
       }
       .strip {
