@@ -1,0 +1,51 @@
+---
+// 覆盖 Starlight 内置 ThemeSelect（自动/浅色/深色下拉框）：
+// 换成与首页同款的 🌙/☀️ 幽灵图标钮；存储键统一 starlight-theme，主题选择跨页互通。
+// ⚠️ Starlight 0.43 的 :root 默认=暗色（浅色需显式 data-theme='light'）：
+// 切换时必须显式设 'light'/'dark'，禁止 delete dataset.theme——属性一缺，页眉/侧栏走默认暗色、
+// 内容区走自定义绿底，出现"暗页眉+绿内容"混色僵尸态（2026-12-05 图4 实证）。
+---
+
+<button class="mkz-theme-toggle" type="button" aria-label="切换深浅色模式">🌙</button>
+
+<style>
+  .mkz-theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1.35rem;
+    line-height: 1;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+  }
+  .mkz-theme-toggle:hover {
+    background: var(--sl-color-bg-nav);
+    color: var(--sl-color-accent, #22c55e);
+  }
+</style>
+
+<script>
+  function mkzSyncThemeIcon() {
+    var btn = document.querySelector('.mkz-theme-toggle');
+    if (btn) btn.textContent = document.documentElement.dataset.theme === 'dark' ? '☀️' : '🌙';
+  }
+  function mkzOnThemeClick(e) {
+    var t = e.target;
+    if (!(t instanceof Element) || !t.closest('.mkz-theme-toggle')) return;
+    var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    try {
+      localStorage.setItem('starlight-theme', next);
+    } catch (err) {}
+    document.documentElement.dataset.theme = next; // 显式设值，绝不删除属性
+    mkzSyncThemeIcon();
+  }
+  document.addEventListener('click', mkzOnThemeClick);
+  document.addEventListener('DOMContentLoaded', mkzSyncThemeIcon);
+  document.addEventListener('astro:after-swap', mkzSyncThemeIcon);
+  mkzSyncThemeIcon();
+</script>

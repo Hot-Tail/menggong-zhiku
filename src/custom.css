@@ -18,21 +18,60 @@
 }
 
 [data-theme='dark'] {
-	--sl-color-bg: #151517; /* neutral-bluish-950 */
-	--sl-color-bg-accent: #1b1b1c; /* neutral-bluish-900 */
+	--sl-color-bg: #111c14; /* 与首页暗色 --bg 对齐（2026-12-05 孟工定「以首页为准」：暗绿画布，弃中性 #151517） */
+	--sl-color-bg-accent: #16241a; /* 随画布转绿调（原 #1b1b1c 中性灰与暗绿底分裂） */
 	--sl-color-bg-inline-code: rgba(255, 255, 255, 0.08);
 	--sl-color-fg: rgba(255, 255, 255, 0.9);
 	--sl-color-fg-muted: rgba(255, 255, 255, 0.55);
 	--sl-color-border: rgba(255, 255, 255, 0.14);
+	--sl-color-bg-sidebar: var(--sl-color-bg); /* 侧栏底与全页统一（2026-12-05 孟工批注：暗色灰块分裂感；浅色实测已统一，仅暗色偏 gray-7） */
 	--sl-color-accent: #4ed17e; /* green-400 暗色提亮 */
 	--sl-color-accent-high: #b7ecd0;
 	--sl-color-accent-low: rgba(34, 197, 94, 0.15);
 	--sl-color-text-accent: #4ed17e;
 }
 
+/* 中英混排自动间距对齐首页（2026-12-05 字间距复查实锤）：Starlight reset 给 [lang]:lang(zh)
+   （html 与 main 都带 lang）开 text-autospace:normal，首页无 lang=无自动间距——页脚同串
+   宽差 6.5px 根因。用同选择器非 layer 规则正面覆盖，全站关闭与首页排版一致 */
+[lang]:where(:lang(zh), :lang(ja)) {
+	text-autospace: no-autospace;
+}
+
 body {
 	font-family:
 		"PingFang SC", "Microsoft YaHei", -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* 页眉底色与页面同色（2026-12-05 图2/图3 病灶：Starlight 把 <header class="header"> 底色定为
+   --sl-color-bg-nav（浅色=gray-6 灰白，暗色=gray-7），旧规则 div.header 打不中 header 元素且
+   特异性 (0,1,1) < Starlight scoped 的 .header[data-astro-cid] (0,2,0)；
+   body .header.header = (0,2,1) 必胜。暗色下同步改用页面底色，与侧栏/正文一致 */
+body .header.header {
+	background-color: var(--sl-color-bg);
+}
+
+/* 100vw 含滚动条宽度，页脚破格可能超视口零头，横向一律裁掉（不影响纵向滚动与固定元素） */
+body {
+	overflow-x: clip;
+}
+
+/* 搜索按钮/弹窗与绿页同系（2026-12-05 批注①：Starlight 默认 bg=--sl-color-black（浅色=纯白）
+   + kbd=gray-6 近白，绿页上突兀；改绿系浅底，非 layer 规则胜 @layer starlight.core） */
+site-search button[data-open-modal] {
+	background-color: rgba(34, 197, 94, 0.06);
+	border-color: rgba(35, 60, 44, 0.14);
+	color: var(--sl-color-fg-muted);
+}
+site-search button[data-open-modal]:hover {
+	border-color: var(--sl-color-accent);
+	color: var(--sl-color-fg);
+}
+site-search button[data-open-modal] > kbd {
+	background-color: rgba(35, 60, 44, 0.08);
+}
+site-search dialog {
+	background-color: #f4fcf7;
 }
 
 /* 侧栏当前页高亮（DSW 同款：green-500-a12 底 + green-900 字；暗色走变量） */
@@ -45,6 +84,21 @@ nav.sidebar a[aria-current='page'] {
 [data-theme='dark'] nav.sidebar a[aria-current='page'] {
 	background-color: var(--sl-color-accent-low) !important;
 	color: var(--sl-color-accent-high) !important;
+}
+
+/* 右栏目录链接与正文同色（2026-12-05 孟工批注：暗色下「概述」绿字突兀）：
+   Starlight 目录当前节用 accent 绿高亮（aria-current），改为统一 muted 色，
+   当前节仅加粗+提亮一档区分，不再异色；:visited 一并钉死防浏览器默认色穿透 */
+.right-sidebar :where(a),
+.right-sidebar :where(a):visited {
+	color: var(--sl-color-fg-muted);
+}
+.right-sidebar :where(a:hover) {
+	color: var(--sl-color-fg);
+}
+.right-sidebar :where(a[aria-current]) {
+	color: var(--sl-color-fg);
+	font-weight: 600;
 }
 
 /* 阅读进度条（2026-12-05 三件套之一）：纯 CSS 滚动驱动，长文页随滚动填充；

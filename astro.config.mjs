@@ -19,6 +19,7 @@ export default defineConfig({
 			components: {
 				Footer: './src/components/Footer.astro',
 				SiteTitle: './src/components/SiteTitle.astro',
+				ThemeSelect: './src/components/ThemeToggle.astro',
 			},
 			sidebar: [
 				{ label: 'AI 雷达', items: [{ autogenerate: { directory: 'radar' } }] },
