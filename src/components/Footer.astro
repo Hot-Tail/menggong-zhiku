@@ -50,3 +50,28 @@ import type { Props } from '@astrojs/starlight/props';
     vertical-align: middle;
   }
 </style>
+
+<style is:global>
+  /* Starlight 0.43 把 Footer 槽位移进了 <main> 内容面板内部，短内容页页脚会浮在页中——
+     用弹性链把页脚推到视口底部（短页）或文档尾（长页），不遮挡内容。
+     仅作用于 Starlight 内页；首页（index.astro）不加载本组件，不受影响。 */
+  main {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - var(--sl-nav-height) - var(--sl-mobile-toc-height, 0px));
+  }
+  main > .content-panel:last-child,
+  main > .content-panel:last-child > .sl-container {
+    display: flex;
+    flex-direction: column;
+  }
+  main > .content-panel:last-child {
+    flex: 1;
+  }
+  main > .content-panel:last-child > .sl-container {
+    flex: 1;
+  }
+  .beian-footer {
+    margin-top: auto;
+  }
+</style>
