@@ -1,139 +1,239 @@
 ---
-// 孟工智库首页 · DSW 设计体系（DSH ui-theme 插件 asar 实测 token）· 3.1 前景黑版
-// 字号刻度向大厂官网看齐：H1 52px / 副标 18px / 卡片标题 20px / 正文 14px / tag 12px
-// 前景规范：圈选前景（×/副标/按钮/tag/列表）改标准黑，绿色保留在底色/主按钮/hover 点缀
-// 服务目录：数据整理与自动化处理（线上）+ 电视优化（经验展示·限本地亲友）
+// 孟工智库首页 · 极简目录式 v2（2026-12-03 孟工拍板「全做」）
+// 结构：公告位+双栏目卡（左绿条+最新标题自动拉取）+数字速览带+页脚；无 hero 无营销层
+// 色板：3.1 锁定版（浅绿底 #e6faed / 主绿 #22c55e / 标准黑字阶）
+// 最新标题：构建时从 docs collection 自动拉取，栏目无文章时不渲染（优雅降级）
+import { getCollection } from 'astro:content';
+import { ClientRouter } from 'astro:transitions'; // 页面过渡（2026-12-05 三件套之一；astro 7.3.8 本机 types 实锤 API）
+
+const allDocs = await getCollection('docs');
+const pick = (dir: string, n = 3) =>
+  allDocs
+    .filter((d) => d.id.startsWith(dir + '/') && d.id !== dir + '/index')
+    .slice(0, n);
+const radarPosts = pick('radar');
+const projectPosts = pick('projects');
+// 速览数字构建时同源动态计数（2026-12-05 audit 修复：替代硬编码，发文即自动更新）
+const countIn = (dir: string) =>
+  allDocs.filter((d) => d.id.startsWith(dir + '/') && d.id !== dir + '/index').length;
+const radarCount = countIn('radar');
+const projectCount = countIn('projects');
 ---
 <!DOCTYPE html>
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>孟工智库 — 17 年弱电工程经验 × AI 自动化管线</title>
-    <meta name="description" content="工程判断力定标准，AI 管线拼交付。数据整理与自动化处理、电视优化经验服务，首次需求免费评估。" />
+    <ClientRouter />
+    <script is:inline>
+      (function () {
+        var apply = function () {
+          var t = null;
+          try { t = localStorage.getItem('mkz-theme'); } catch (e) {}
+          if (t === 'dark' || (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.dataset.theme = 'dark';
+          } else {
+            delete document.documentElement.dataset.theme;
+          }
+          var btn = document.querySelector('.theme-toggle');
+          if (btn) btn.textContent = document.documentElement.dataset.theme === 'dark' ? '☀️' : '🌙';
+        };
+        apply();
+        document.addEventListener('DOMContentLoaded', apply);
+        document.addEventListener('astro:after-swap', apply); // 页面过渡换 DOM 后重涂主题
+        window.mkzToggleTheme = function () {
+          var dark = document.documentElement.dataset.theme === 'dark';
+          try { localStorage.setItem('mkz-theme', dark ? 'light' : 'dark'); } catch (e) {}
+          apply();
+        };
+      })();
+    </script>
+    <title>孟工智库</title>
+    <meta name="description" content="孟工智库——只发实测过的：AI 趋势关联分析、AI 切身实测项目、生活实感与纠偏。要想安逸先 AI。" />
     <style>
+      /* 色板 3.1 锁定版 · token 化（2026-12-05 audit 修复；暗色模式扩展位=在 :root 覆写即可，未实现） */
+      :root {
+        --bg: #e6faed;
+        --accent: #22c55e;
+        --accent-hover: #4ed17e;
+        --ink: rgba(35, 60, 44, 0.9);
+        --ink-strong: rgba(0, 0, 0, 0.9);
+        --ink-body: rgba(0, 0, 0, 0.75);
+        --ink-muted: #55685c; /* 页脚/时间戳：对 --bg 对比度 ≈5.5:1（原 45% 透明 ≈2.4:1 不达 WCAG AA） */
+        --line: rgba(35, 60, 44, 0.12);
+        --accent-08: rgba(34, 197, 94, 0.08);
+        --accent-12: rgba(34, 197, 94, 0.12);
+        --ink-soft: rgba(0, 0, 0, 0.55); /* 时间戳等次级文字 */
+      }
+      /* 暗色模式（2026-12-05 三件套之一）：token 层整体覆写，跟随切换钮/系统偏好 */
+      :root[data-theme='dark'] {
+        --bg: #111c14;
+        --accent: #38d47f;
+        --accent-hover: #5fe29a;
+        --ink: rgba(226, 242, 233, 0.9);
+        --ink-strong: rgba(255, 255, 255, 0.92);
+        --ink-body: rgba(255, 255, 255, 0.78);
+        --ink-soft: rgba(255, 255, 255, 0.6);
+        --ink-muted: #92a89b;
+        --line: rgba(226, 242, 233, 0.14);
+        --accent-08: rgba(56, 212, 127, 0.1);
+        --accent-12: rgba(56, 212, 127, 0.16);
+      }
       * { margin: 0; padding: 0; box-sizing: border-box; }
       html, body { height: 100%; }
       body {
         font-family: "PingFang SC", "Microsoft YaHei", -apple-system, "Helvetica Neue", Arial, sans-serif;
-        background: #e6faed; /* green-100 */
-        color: rgba(35, 60, 44, 0.9); /* green-900 墨绿字 */
+        background: var(--bg);
+        color: var(--ink);
         display: flex;
         flex-direction: column;
         min-height: 100vh;
       }
       a { text-decoration: none; color: inherit; }
-      .nav {
-        display: flex; align-items: center; justify-content: space-between;
-        padding: 0 2.5rem; height: 64px;
-        border-bottom: 1px solid rgba(35, 60, 44, 0.12);
-        position: sticky; top: 0; background: #e6faed; z-index: 10;
+      .visually-hidden {
+        position: absolute; width: 1px; height: 1px; margin: -1px;
+        padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
       }
-      .logo { font-size: 0.875rem; color: rgba(35, 60, 44, 0.7); }
-      .logo:hover { color: #22c55e; }
-      .nav-links { display: flex; gap: 2rem; font-size: 0.875rem; color: rgba(35, 60, 44, 0.7); }
-      .nav-links a:hover { color: #22c55e; }
-      .hero {
-        text-align: center;
-        padding: 6rem 1.5rem 4.25rem;
-        background: linear-gradient(180deg, rgba(34, 197, 94, 0.08) 0%, #e6faed 100%);
+      .notice {
+        position: sticky; top: 0; z-index: 20;
+        width: 100%; padding: 0.6rem 0;
+        background: var(--bg); /* 置顶吸附时垫底，滚过内容不透底 */
       }
-      .hero h1 { font-size: 3.25rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 1.25rem; }
-      .hero h1 em { font-style: normal; color: #000000; }
-      .hero p.sub { font-size: 1.125rem; color: rgba(0, 0, 0, 0.8); margin-bottom: 2.4rem; }
-      .hero .cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-      .btn {
-        display: inline-block; padding: 0.75rem 2.4rem; border-radius: 6px;
-        font-size: 0.9375rem; transition: all 0.2s;
+      .marquee {
+        overflow: hidden;
+        margin: 0 86px; /* 两侧留白改由容器承担（原在遮罩层，致循环接缝跳变） */
+        container-type: inline-size; /* 供格子用 cqw 精确取带宽 */
+        -webkit-mask-image: linear-gradient(to right, transparent 0, #000 40px, #000 calc(100% - 40px), transparent);
+        mask-image: linear-gradient(to right, transparent 0, #000 40px, #000 calc(100% - 40px), transparent);
       }
-      .btn-primary { background: #22c55e; color: #ffffff; }
-      .btn-primary:hover { background: #4ed17e; }
-      .btn-ghost { border: 1px solid rgba(0, 0, 0, 0.85); color: #000000; background: transparent; }
-      .btn-ghost:hover { background: rgba(0, 0, 0, 0.06); }
+      .marquee-track {
+        display: inline-flex; white-space: nowrap;
+        animation: marquee 12s linear infinite;
+      }
+      .notice-group {
+        display: inline-flex; flex-shrink: 0;
+        width: calc(100vw - 172px); /* 回退：不支持容器查询单位的老浏览器 */
+        width: 100cqw; /* 格子周长=公告轨道可视带宽（容器精确值），接缝落在渐隐透明点=零跳变 */
+      }
+      .notice-item {
+        font-size: 0.875rem; color: var(--ink-strong); /* 2026-12-05 孟工令：滚动文字用黑色，省力 */
+        letter-spacing: 0.08em; /* 2026-12-05 孟工令：字间距放宽松 */
+      }
+      .notice-badge {
+        color: var(--accent); font-weight: 600;
+        border: 1px solid var(--accent); border-radius: 4px;
+        padding: 0.05rem 0.4rem; margin-right: 0.6rem; font-size: 0.8125rem;
+      }
+      .notice-item a { color: inherit; }
+      .notice-item a:hover { color: var(--accent); } /* 悬停停滚+变绿提示可点 */
+      .theme-toggle {
+        position: absolute; right: 0.5rem; top: 50%; transform: translateY(-50%); z-index: 2;
+        display: inline-flex; align-items: center; justify-content: center;
+        background: transparent; color: var(--ink); border: none; /* 无填充无环（孟工令）：纯图标浮层 */
+        border-radius: 50%; padding: 0; font-size: 1.6rem; line-height: 1;
+        min-width: 44px; min-height: 44px; /* 触控区=a11y 标准 */
+        cursor: pointer; font-family: inherit;
+      }
+      .theme-toggle:hover { background: var(--accent-12); color: var(--accent); }
+      .marquee:hover .marquee-track { animation-play-state: paused; } /* 悬停暂停，移开续播（2026-12-05 孟工令） */
+      @keyframes marquee {
+        from { transform: translateX(0); }
+        to { transform: translateX(-50%); } /* 位移一半=一个单元（文字+屏宽间隔）：衔接点严格对齐 */
+      }
+      @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } } /* 减动效偏好：停滚保静态 */
       .cards {
-        display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;
-        padding: 2.5rem 1.5rem 3.5rem; max-width: 1080px; margin: 0 auto; width: 100%;
+        display: flex; gap: 1.25rem; flex-wrap: wrap;
+        max-width: 860px; margin: 2.25rem auto 0; width: 100%; padding: 0 1.5rem;
       }
       .card {
-        flex: 1 1 320px; max-width: 480px;
-        border: 1px solid rgba(34, 197, 94, 0.12); border-radius: 9px;
-        padding: 1.8rem 1.6rem; background: rgba(34, 197, 94, 0.08);
-        box-shadow: 0 1px 4px rgba(34, 197, 94, 0.10);
-        text-align: left;
+        flex: 1 1 320px;
+        border: 1px solid var(--accent-12); border-left: 4px solid var(--accent); border-radius: 9px;
+        padding: 1.5rem 1.4rem; background: var(--accent-08);
+        box-shadow: 0 1px 4px var(--accent-12);
+        transition: all 0.2s;
       }
-      .card:hover { box-shadow: 0 4px 16px rgba(34, 197, 94, 0.18); border-color: #4ed17e; }
-      .card h3 { font-size: 1.25rem; margin-bottom: 0.9rem; color: rgba(0, 0, 0, 0.9); }
-      .card ul { list-style: none; }
-      .card li {
-        font-size: 0.875rem; color: rgba(0, 0, 0, 0.8); line-height: 1.75;
-        padding-left: 1.1em; position: relative;
+      .card:hover { box-shadow: 0 4px 16px var(--accent-12); border-color: var(--accent-hover); }
+      .card { position: relative; cursor: pointer; }
+      .card h2 a::after { content: ''; position: absolute; inset: 0; } /* 拉伸链接：点击区铺满整卡 */
+      .card:hover h2 a { color: var(--accent); } /* 进卡即标题变绿=整卡可点的视觉提示 */
+      .card-list a { position: relative; z-index: 1; } /* 未来文章标题链接浮于拉伸层之上，保住自身可点 */
+      .card h2 { font-size: 1.25rem; margin-bottom: 0.55rem; color: var(--ink-strong); }
+      .card h2 a:hover { color: var(--accent); }
+      .card-list { list-style: none; margin-top: 0.5rem; }
+      .card-list li {
+        font-size: 0.8125rem; color: var(--ink-body); line-height: 1.9;
+        padding-left: 1em; position: relative;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
       }
-      .card li::before { content: "·"; position: absolute; left: 0; color: #000000; font-weight: 700; }
-      .card .tag {
-        display: inline-block; font-size: 0.75rem; color: #000000; background: rgba(34, 197, 94, 0.12);
-        border-radius: 3px; padding: 0.15rem 0.55rem; margin-bottom: 0.8rem;
+      .card-list li::before { content: "·"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+      .card-list a:hover { color: var(--accent); }
+      .stats {
+        max-width: 860px; margin: 1.75rem auto 0; width: 100%; padding: 0 1.5rem;
       }
-      .strip {
-        background: rgba(34, 197, 94, 0.12); color: #233c2c; text-align: center;
-        padding: 0.9rem 1.5rem; font-size: 0.875rem;
+      .stats-inner {
+        background: var(--accent-12); color: var(--ink); text-align: center;
+        border-radius: 6px; padding: 0.7rem 1.5rem; font-size: 0.875rem;
       }
+      .stats-inner strong { color: var(--ink-strong); font-weight: 700; }
       .footer {
-        margin-top: auto; border-top: 1px solid rgba(35, 60, 44, 0.12);
-        background: #e6faed; padding: 1.2rem 1.5rem;
-        text-align: center; font-size: 13px; color: rgba(35, 60, 44, 0.45); line-height: 2;
+        margin-top: auto; border-top: 1px solid var(--line);
+        background: var(--bg); padding: 1.2rem 1.5rem;
+        text-align: center; font-size: 13px; color: var(--ink-muted); line-height: 2;
       }
       .footer-inner { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem; }
-      .footer a { color: rgba(35, 60, 44, 0.45); }
-      .footer a:hover { color: #22c55e; }
-      @media (max-width: 640px) {
-        .nav-links { display: none; }
-        .hero h1 { font-size: 2.125rem; }
-      }
+      .footer a { color: var(--ink-muted); }
+      .footer a:hover { color: var(--accent); }
     </style>
   </head>
   <body>
-    <div class="nav">
-      <a class="logo" href="/">首页</a>
-      <div class="nav-links">
-        <a href="/services/">服务与能力</a>
-        <a href="/radar/">前沿雷达</a>
-        <a href="/pitfalls/">避坑手册</a>
+    <h1 class="visually-hidden">孟工智库</h1>
+    <main>
+    <!-- 公告位：跑马灯（右→左循环，2026-12-05 孟工拍板 C 案）；最多 1-2 条，带日期；无公告时整块留空；第二份 aria-hidden 供无缝循环 -->
+    <div class="notice">
+      <div class="marquee">
+        <div class="marquee-track">
+          <div class="notice-group">
+            <span class="notice-item"><span class="notice-badge">公告</span><a href="/radar/">AI 雷达首批 5 篇整理中 · AI 实测电视项目页即上</a></span>
+          </div>
+          <div class="notice-group" aria-hidden="true">
+            <span class="notice-item"><span class="notice-badge">公告</span><a href="/radar/">AI 雷达首批 5 篇整理中 · AI 实测电视项目页即上</a></span>
+          </div>
+        </div>
       </div>
-    </div>
-
-    <div class="hero">
-      <h1>17 年弱电工程经验 <em>×</em> AI 自动化管线</h1>
-      <p class="sub">工程判断力定标准，AI 管线拼交付——交付物以「可验证」为第一原则</p>
-      <div class="cta">
-        <a class="btn btn-primary" href="/services/">查看服务与能力</a>
-        <a class="btn btn-ghost" href="/services/#数据整理与自动化处理线上服务">首次需求免费评估</a>
-      </div>
+      <button class="theme-toggle" type="button" aria-label="切换深浅色模式" onclick="mkzToggleTheme()">🌙</button>
     </div>
 
     <div class="cards">
       <div class="card">
-        <span class="tag">线上服务</span>
-        <h3>数据整理与自动化处理</h3>
-        <ul>
-          <li>电商竞品数据整理 / 报表代做——附数据源清单与抽样核验表</li>
-          <li>公开数据采集脚本定制——合规边界前置说明</li>
-          <li>窄定制监控 + 定期报告——覆盖率与频率 SLA 白纸黑字</li>
-        </ul>
+        <h2><a href="/radar/">AI 雷达</a></h2>
+        {radarPosts.length > 0 && (
+          <ul class="card-list">
+            {radarPosts.map((p) => (
+              <li><a href={'/' + p.id}>{p.data.title}</a></li>
+            ))}
+          </ul>
+        )}
       </div>
       <div class="card">
-        <span class="tag">经验展示 · 限本地亲友</span>
-        <h3>电视优化</h3>
-        <ul>
-          <li>救砖 / 精简系统 / 极简桌面 / 电视运维</li>
-          <li>全流程实证：选型指南、工具链、SOP 齐备</li>
-          <li>咸阳西安本地自然需求，费用 500 元内</li>
-        </ul>
+        <h2><a href="/projects/">AI 实测</a></h2>
+        {projectPosts.length > 0 && (
+          <ul class="card-list">
+            {projectPosts.map((p) => (
+              <li><a href={'/' + p.id}>{p.data.title}</a></li>
+            ))}
+          </ul>
+        )}
       </div>
     </div>
 
-    <div class="strip">首次需求免费评估：描述需求 → 可行性评估 → 报价确认 → 交付</div>
+    {(projectCount > 0 || radarCount > 0) && (
+      <div class="stats">
+        <div class="stats-inner"><strong>{projectCount}</strong> 个实测项目 · <strong>{radarCount}</strong> 篇深度分析 · 持续更新</div>
+      </div>
+    )}
+    </main>
 
-    <div class="footer">
+    <footer class="footer">
       <div class="footer-inner">
       <span>© 2026 孟工智库</span>
       <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">陕ICP备2026029267号-1</a>
@@ -148,6 +248,6 @@
         <span>陕公网安备 61048102000223号</span>
       </a>
       </div>
-    </div>
+    </footer>
   </body>
 </html>

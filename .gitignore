@@ -24,3 +24,7 @@ pl_tmp.json
 # 本地工具目录误放仓库根（fastgithub 解压件，禁止入库）
 fastgithub-win-x64-2/
 fastgithub_win-x64-1/
+
+# local dev artifacts
+astro-dev.log
+*.bak-2*
