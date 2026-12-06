@@ -1,0 +1,712 @@
+2026-12-05 12:32:08.672: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:32:08.672: [INFO] Profiles total count: 1
+2026-12-05 12:32:08.672: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 12:32:08.672: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:32:08.672: [INFO] VisibilityChanged: 0
+2026-12-05 12:32:08.716: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 12:32:08.716: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 12:32:08.716: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 12:32:08.716: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 12:32:09.102: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-05 12:32:11.863: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-05 12:32:11.872: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:32:11.879: [INFO] Primary account changed.
+2026-12-05 12:32:11.879: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-12-05 12:32:11.914: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:32:11.938: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:32:58.445: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:32:58.445: [INFO] Profiles total count: 1
+2026-12-05 12:32:58.445: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 12:32:58.445: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:32:58.445: [INFO] VisibilityChanged: 0
+2026-12-05 12:32:58.496: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 12:32:58.497: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 12:32:58.497: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 12:32:58.497: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 12:32:58.533: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:32:59.485: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:33:01.220: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:33:01.235: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:33:01.240: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:33:01.248: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:33:01.253: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:33:01.258: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:33:01.262: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:33:01.269: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:33:01.959: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:33:01.980: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:33:02.311: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:33:02.566: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:33:02.571: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:33:02.586: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:33:03.238: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:33:03.241: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:33:03.451: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:34:11.353: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:34:11.353: [INFO] Profiles total count: 1
+2026-12-05 12:34:11.353: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 12:34:11.353: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:34:11.353: [INFO] VisibilityChanged: 0
+2026-12-05 12:34:11.418: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 12:34:11.418: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 12:34:11.418: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 12:34:11.418: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 12:34:11.449: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:34:12.542: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:34:13.374: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:34:13.378: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:34:13.381: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:34:13.399: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:34:13.401: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:34:13.404: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:34:13.411: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:34:13.417: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:34:14.764: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:34:14.786: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:34:15.056: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:34:15.221: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:34:15.227: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:34:15.239: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:34:16.033: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:34:16.247: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:37:14.692: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:37:14.692: [INFO] Profiles total count: 1
+2026-12-05 12:37:14.692: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 12:37:14.692: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:37:14.692: [INFO] VisibilityChanged: 0
+2026-12-05 12:37:14.755: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 12:37:14.755: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 12:37:14.755: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 12:37:14.755: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 12:37:14.775: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:37:14.798: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:37:15.803: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:37:16.568: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:37:16.571: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:37:16.573: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:37:16.585: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:37:16.587: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:37:16.589: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:37:16.593: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:37:16.597: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:37:17.536: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:37:18.001: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:37:18.394: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:37:18.548: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:37:18.552: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:37:19.060: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:37:19.342: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:37:19.345: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:37:20.298: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:37:20.519: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:37:20.610: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:37:21.057: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:39:34.371: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:39:34.371: [INFO] Profiles total count: 1
+2026-12-05 12:39:34.371: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 12:39:34.371: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:39:34.371: [INFO] VisibilityChanged: 0
+2026-12-05 12:39:34.428: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 12:39:34.428: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 12:39:34.428: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 12:39:34.428: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 12:39:34.438: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:39:34.464: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:39:35.300: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:39:36.130: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:39:36.134: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:39:36.138: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:39:36.162: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:39:36.164: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:39:36.169: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:39:36.176: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:39:36.179: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:39:37.812: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:39:37.831: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:39:38.562: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:39:38.939: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:39:38.944: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:39:38.955: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:39:40.096: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:39:40.103: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:39:40.309: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:40:54.764: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:40:54.764: [INFO] Profiles total count: 1
+2026-12-05 12:40:54.764: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 12:40:54.764: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:40:54.764: [INFO] VisibilityChanged: 0
+2026-12-05 12:40:54.832: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:40:54.834: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 12:40:54.834: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 12:40:54.834: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 12:40:54.834: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 12:40:54.864: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:40:54.968: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:40:56.530: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:40:56.533: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:40:56.536: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:40:56.546: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:40:56.549: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:40:56.551: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:40:56.553: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:40:56.558: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:40:57.324: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:40:57.358: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:40:57.701: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:40:57.949: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:40:57.953: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:40:59.377: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:40:59.380: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:40:59.383: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:40:59.725: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:41:03.756: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:41:03.756: [INFO] Profiles total count: 1
+2026-12-05 12:41:03.756: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 12:41:03.756: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 12:41:03.756: [INFO] VisibilityChanged: 0
+2026-12-05 12:41:03.815: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 12:41:03.815: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 12:41:03.815: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 12:41:03.815: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 12:41:03.823: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:41:03.848: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:41:04.110: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:41:05.272: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:41:05.275: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:41:05.279: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:41:05.292: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:41:05.297: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:41:05.300: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 12:41:05.305: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:41:05.309: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:41:06.225: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:41:06.256: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:41:07.011: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:41:07.206: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 12:41:07.211: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:41:08.187: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:41:08.191: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:41:08.673: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 12:41:08.677: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:14:20.335: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:14:20.335: [INFO] Profiles total count: 1
+2026-12-05 13:14:20.335: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 13:14:20.335: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:14:20.335: [INFO] VisibilityChanged: 0
+2026-12-05 13:14:20.391: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 13:14:20.391: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 13:14:20.391: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 13:14:20.391: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 13:14:20.398: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:20.427: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:20.502: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:27.669: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:27.674: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:27.680: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:27.684: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:27.688: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:27.691: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:27.695: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:14:27.701: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:14:31.245: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:14:31.245: [INFO] Profiles total count: 1
+2026-12-05 13:14:31.245: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 13:14:31.245: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:14:31.245: [INFO] VisibilityChanged: 0
+2026-12-05 13:14:31.306: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 13:14:31.306: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 13:14:31.306: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 13:14:31.306: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 13:14:31.314: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:31.333: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:32.206: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:32.707: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:32.711: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:32.716: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:32.723: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:32.725: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:32.728: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:14:32.731: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:14:32.734: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:14:34.105: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:14:34.138: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:14:34.948: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:14:35.152: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:14:35.157: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:14:35.168: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:14:35.746: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:14:35.987: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:14:36.449: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:17:52.990: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:17:52.990: [INFO] Profiles total count: 1
+2026-12-05 13:17:52.990: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 13:17:52.990: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:17:52.990: [INFO] VisibilityChanged: 0
+2026-12-05 13:17:53.062: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 13:17:53.063: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 13:17:53.063: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 13:17:53.063: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 13:17:53.069: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:17:53.105: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:17:53.651: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:17:56.822: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:17:56.828: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:17:56.833: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:17:56.855: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:17:56.864: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:17:56.869: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:17:56.879: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:17:56.886: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:17:57.851: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:17:57.878: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:17:58.220: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:17:58.487: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:17:58.494: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:17:58.508: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:17:58.928: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:17:59.134: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:17:59.286: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:19:05.653: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:19:05.653: [INFO] Profiles total count: 1
+2026-12-05 13:19:05.653: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 13:19:05.653: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:19:05.653: [INFO] VisibilityChanged: 0
+2026-12-05 13:19:05.740: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 13:19:05.740: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 13:19:05.740: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 13:19:05.740: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 13:19:05.746: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:19:05.771: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:19:06.365: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:19:08.948: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:19:08.955: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:19:08.959: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:19:08.980: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:19:08.991: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:19:08.996: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:19:09.005: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:19:09.012: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:19:10.820: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:19:11.320: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:19:13.088: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:29:52.207: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:29:52.207: [INFO] Profiles total count: 1
+2026-12-05 13:29:52.207: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 13:29:52.207: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:29:52.207: [INFO] VisibilityChanged: 0
+2026-12-05 13:29:52.265: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 13:29:52.265: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 13:29:52.265: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 13:29:52.265: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 13:29:52.271: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:29:52.297: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:29:52.388: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:29:55.405: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:29:55.409: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:29:55.412: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:29:55.421: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:29:55.424: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:29:55.428: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:29:55.433: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:29:55.438: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:29:56.910: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:29:56.952: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:29:57.652: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:29:59.066: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:29:59.073: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:29:59.078: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:29:59.483: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:29:59.694: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:30:00.067: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:35:03.513: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:35:03.513: [INFO] Profiles total count: 1
+2026-12-05 13:35:03.513: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 13:35:03.513: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:35:03.513: [INFO] VisibilityChanged: 0
+2026-12-05 13:35:03.576: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 13:35:03.576: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 13:35:03.576: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 13:35:03.576: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 13:35:03.603: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:35:03.631: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:35:05.590: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:35:12.155: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:35:12.160: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:35:12.165: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:35:12.181: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:35:12.186: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:35:12.190: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:35:12.198: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:35:12.205: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:39:30.399: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:39:30.399: [INFO] Profiles total count: 1
+2026-12-05 13:39:30.399: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=null
+2026-12-05 13:39:30.399: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:39:30.399: [INFO] VisibilityChanged: 0
+2026-12-05 13:39:30.484: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:39:30.499: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 13:39:30.499: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 13:39:30.499: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 13:39:30.499: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 13:39:30.518: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:39:32.885: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:39:34.112: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:39:34.116: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:39:34.125: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:39:34.142: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:39:34.146: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:39:34.151: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:39:34.159: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:39:34.165: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:39:35.367: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:39:36.075: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:39:37.197: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:39:38.023: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:39:38.089: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:39:38.093: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:39:39.271: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:39:39.278: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:39:40.146: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:39:40.737: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:39:40.742: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:39:40.944: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:45:15.126: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:45:15.126: [INFO] Profiles total count: 1
+2026-12-05 13:45:15.126: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T13:39:30.439Z
+2026-12-05 13:45:15.126: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:45:15.126: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T13:39:30.439Z
+2026-12-05 13:45:15.126: [INFO] VisibilityChanged: 0
+2026-12-05 13:45:15.185: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 13:45:15.185: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 13:45:15.185: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 13:45:15.185: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 13:45:15.196: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:45:15.500: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:45:15.516: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:45:15.520: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:45:15.524: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:45:15.528: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:45:16.140: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:45:16.144: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:45:18.664: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:45:18.689: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:45:20.192: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:55:02.908: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:55:02.908: [INFO] Profiles total count: 1
+2026-12-05 13:55:02.908: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T13:39:30.439Z
+2026-12-05 13:55:02.908: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:55:02.908: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T13:39:30.439Z
+2026-12-05 13:55:02.908: [INFO] VisibilityChanged: 0
+2026-12-05 13:55:02.963: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 13:55:02.963: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 13:55:02.963: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 13:55:02.963: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 13:55:02.972: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:55:03.202: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:55:03.205: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:55:03.209: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:55:03.212: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:55:03.238: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:55:04.072: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:55:04.076: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:55:14.831: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:55:14.854: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:56:33.095: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:56:33.095: [INFO] Profiles total count: 1
+2026-12-05 13:56:33.095: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T13:55:02.937Z
+2026-12-05 13:56:33.095: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 13:56:33.095: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T13:55:02.937Z
+2026-12-05 13:56:33.095: [INFO] VisibilityChanged: 0
+2026-12-05 13:56:33.152: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 13:56:33.152: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 13:56:33.152: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 13:56:33.152: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 13:56:33.161: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:56:33.524: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:56:33.572: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:56:33.576: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 13:56:33.582: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:56:33.585: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 13:56:34.212: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:56:34.221: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:56:34.773: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:56:34.793: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 13:56:35.818: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:01:49.862: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:01:49.862: [INFO] Profiles total count: 1
+2026-12-05 14:01:49.862: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T13:56:33.126Z
+2026-12-05 14:01:49.862: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:01:49.862: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T13:56:33.126Z
+2026-12-05 14:01:49.862: [INFO] VisibilityChanged: 0
+2026-12-05 14:01:49.940: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:01:49.962: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:01:49.962: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:01:49.962: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:01:49.962: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:01:50.578: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:01:50.582: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:01:50.587: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:01:50.592: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:01:50.683: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:01:52.259: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:01:52.264: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:01:58.707: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:01:58.997: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:12:09.136: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:12:09.136: [INFO] Profiles total count: 1
+2026-12-05 14:12:09.136: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:02:40.254Z
+2026-12-05 14:12:09.136: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:12:09.136: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:02:40.254Z
+2026-12-05 14:12:09.136: [INFO] VisibilityChanged: 0
+2026-12-05 14:12:09.195: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:12:09.195: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:12:09.195: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:12:09.195: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:12:09.204: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:12:09.287: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:12:09.300: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:12:09.304: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:12:09.306: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:12:09.310: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:12:10.245: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:12:10.248: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:12:13.011: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:12:13.034: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:13:03.082: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:13:03.082: [INFO] Profiles total count: 1
+2026-12-05 14:13:03.082: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:12:09.166Z
+2026-12-05 14:13:03.082: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:13:03.082: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:12:09.166Z
+2026-12-05 14:13:03.082: [INFO] VisibilityChanged: 0
+2026-12-05 14:13:03.146: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:13:03.146: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:13:03.146: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:13:03.146: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:13:03.152: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:13:03.756: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:13:03.830: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:13:03.833: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:13:03.838: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:13:03.843: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:13:04.773: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:13:04.778: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:13:05.506: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:13:05.538: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:15:03.951: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:15:03.951: [INFO] Profiles total count: 1
+2026-12-05 14:15:03.951: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:13:03.113Z
+2026-12-05 14:15:03.951: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:15:03.951: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:13:03.113Z
+2026-12-05 14:15:03.951: [INFO] VisibilityChanged: 0
+2026-12-05 14:15:04.050: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:15:04.050: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:15:04.050: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:15:04.050: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:15:04.059: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:15:04.736: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:15:04.758: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:15:04.761: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:15:04.764: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:15:04.768: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:15:05.643: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:15:05.647: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:15:06.910: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:15:07.212: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:16:31.167: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:16:31.167: [INFO] Profiles total count: 1
+2026-12-05 14:16:31.167: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:15:03.986Z
+2026-12-05 14:16:31.167: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:16:31.167: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:15:03.986Z
+2026-12-05 14:16:31.167: [INFO] VisibilityChanged: 0
+2026-12-05 14:16:31.225: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:16:31.225: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:16:31.225: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:16:31.225: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:16:31.232: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:16:31.633: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:16:31.640: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:16:31.643: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:16:31.647: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:16:31.651: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:16:32.090: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:16:32.102: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:16:32.771: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:16:32.790: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:17:40.397: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:17:40.397: [INFO] Profiles total count: 1
+2026-12-05 14:17:40.397: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:16:31.196Z
+2026-12-05 14:17:40.397: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:17:40.397: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:16:31.196Z
+2026-12-05 14:17:40.397: [INFO] VisibilityChanged: 0
+2026-12-05 14:17:40.453: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:17:40.453: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:17:40.453: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:17:40.453: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:17:40.460: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:17:40.579: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:17:40.582: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:17:40.585: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:17:40.589: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:17:41.264: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:17:41.269: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:17:41.334: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:17:43.822: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:17:43.842: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:18:55.631: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:18:55.631: [INFO] Profiles total count: 1
+2026-12-05 14:18:55.631: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:18:23.387Z
+2026-12-05 14:18:55.631: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:18:55.631: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:18:23.387Z
+2026-12-05 14:18:55.631: [INFO] VisibilityChanged: 0
+2026-12-05 14:18:55.690: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:18:55.690: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:18:55.690: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:18:55.690: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:18:55.698: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:18:55.809: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:18:55.830: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:18:55.833: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:18:55.838: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:18:55.843: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:18:56.534: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:18:56.537: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:18:57.151: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:18:57.170: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:19:27.850: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:19:27.850: [INFO] Profiles total count: 1
+2026-12-05 14:19:27.850: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:18:55.657Z
+2026-12-05 14:19:27.850: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:19:27.850: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:18:55.657Z
+2026-12-05 14:19:27.850: [INFO] VisibilityChanged: 0
+2026-12-05 14:19:27.912: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:19:27.912: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:19:27.912: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:19:27.912: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:19:27.920: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:19:28.329: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:19:28.339: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:19:28.343: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:19:28.347: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:19:28.353: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:19:28.611: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:19:28.615: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:19:29.334: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:19:29.352: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:20:37.829: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:20:37.829: [INFO] Profiles total count: 1
+2026-12-05 14:20:37.829: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:19:27.882Z
+2026-12-05 14:20:37.829: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:20:37.829: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:19:27.882Z
+2026-12-05 14:20:37.829: [INFO] VisibilityChanged: 0
+2026-12-05 14:20:37.897: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:20:37.897: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:20:37.897: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:20:37.897: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:20:37.909: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:20:38.907: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:20:38.925: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:20:38.937: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:20:38.944: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:20:38.948: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:20:40.056: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:20:40.066: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:20:41.097: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:20:41.116: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:22:32.861: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:22:32.861: [INFO] Profiles total count: 1
+2026-12-05 14:22:32.861: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:21:26.897Z
+2026-12-05 14:22:32.861: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:22:32.861: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:21:26.897Z
+2026-12-05 14:22:32.861: [INFO] VisibilityChanged: 0
+2026-12-05 14:22:32.959: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:22:32.959: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:22:32.959: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:22:32.959: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:22:32.984: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:22:33.096: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:22:33.126: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:22:33.129: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:22:33.132: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:22:33.139: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:22:34.830: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:22:34.836: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:22:35.200: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:22:35.240: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:23:13.092: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:23:13.092: [INFO] Profiles total count: 1
+2026-12-05 14:23:13.092: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:21:26.897Z
+2026-12-05 14:23:13.092: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:23:13.092: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:21:26.897Z
+2026-12-05 14:23:13.092: [INFO] VisibilityChanged: 0
+2026-12-05 14:23:13.163: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:23:13.163: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:23:13.163: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:23:13.163: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:23:13.179: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:23:13.317: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:23:13.340: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:23:13.344: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:23:13.349: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:23:13.352: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:23:15.235: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:23:15.247: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:23:51.598: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:23:51.598: [INFO] Profiles total count: 1
+2026-12-05 14:23:51.599: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:23:38.977Z
+2026-12-05 14:23:51.599: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:23:51.599: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:23:38.977Z
+2026-12-05 14:23:51.599: [INFO] VisibilityChanged: 0
+2026-12-05 14:23:51.695: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:23:51.695: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:23:51.695: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:23:51.695: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:23:51.701: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:23:52.232: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:23:52.271: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:23:52.276: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:23:52.280: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:23:52.283: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:23:53.496: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:23:53.499: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:23:54.127: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:23:54.156: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:27:27.175: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:27:27.175: [INFO] Profiles total count: 1
+2026-12-05 14:27:27.175: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:23:51.630Z
+2026-12-05 14:27:27.175: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:27:27.175: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:23:51.630Z
+2026-12-05 14:27:27.175: [INFO] VisibilityChanged: 0
+2026-12-05 14:27:27.236: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:27:27.236: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:27:27.236: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:27:27.236: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:27:27.248: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:27:27.460: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:27:27.548: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:27:27.552: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:27:27.557: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:27:27.563: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:27:28.130: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:27:28.134: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:27:28.926: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:27:28.949: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:27:59.637: [INFO] CurrentProfilePath: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:27:59.637: [INFO] Profiles total count: 1
+2026-12-05 14:27:59.637: [INFO] Profile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:27:27.205Z
+2026-12-05 14:27:59.637: [INFO] LastUsedProfileDir: D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default
+2026-12-05 14:27:59.637: [INFO] MostRecentlyActiveProfile: name=用户配置 1 path=D:\AI档案\menggong-zhiku\.tmp-shots\edge-profile\Default lastActive=2026-12-05T14:27:27.205Z
+2026-12-05 14:27:59.637: [INFO] VisibilityChanged: 0
+2026-12-05 14:27:59.698: [INFO] OnDoneLoading sync enabled: 0
+2026-12-05 14:27:59.698: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-05 14:27:59.698: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-05 14:27:59.698: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-05 14:27:59.704: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:28:00.120: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:28:00.124: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-05 14:28:00.128: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:28:00.134: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:28:00.640: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 5
+2026-12-05 14:28:00.649: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:28:00.654: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:28:01.674: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6
+2026-12-05 14:28:01.695: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 6

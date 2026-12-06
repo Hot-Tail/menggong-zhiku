@@ -1,0 +1,1516 @@
+2026-12-05 12:32:08.278: [INFO][Sync] Reset engine, reason: 8
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Bookmarks
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Preferences
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Passwords
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Autofill Profiles
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Autofill
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Extensions
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Sessions
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Extension settings
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: History Delete Directives
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Device Info
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: User Consents
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Send Tab To Self
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Web Apps
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: History
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Saved Tab Group
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-12-05 12:32:08.278: [INFO][Sync] Stopped: Edge Workspace
+2026-12-05 12:32:08.278: [INFO][Sync] SyncState after authenticated was: NotSignedIn
+2026-12-05 12:32:09.099: [INFO][Sync] Reset engine, reason: 8
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: Bookmarks
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: Preferences
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: Passwords
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: Autofill Profiles
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: Autofill
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: Extensions
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: Sessions
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: Extension settings
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: History Delete Directives
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: Device Info
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: User Consents
+2026-12-05 12:32:09.099: [INFO][Sync] Stopped: Send Tab To Self
+2026-12-05 12:32:09.100: [INFO][Sync] Stopped: Web Apps
+2026-12-05 12:32:09.100: [INFO][Sync] Stopped: History
+2026-12-05 12:32:09.100: [INFO][Sync] Stopped: Saved Tab Group
+2026-12-05 12:32:09.100: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-12-05 12:32:09.100: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-12-05 12:32:09.100: [INFO][Sync] Stopped: Edge Workspace
+2026-12-05 12:32:11.865: [INFO][Sync] Try to start sync engine
+2026-12-05 12:32:11.878: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 12:32:11.878: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 12:32:11.878: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 12:32:11.878: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 12:32:11.891: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 12:32:11.934: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:32:11.935: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:32:11.935: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 12:32:13.095: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:32:13.095: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:32:13.095: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 12:32:13.096: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:32:13.096: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 12:32:13.096: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 12:32:13.566: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 12:32:13.566: [INFO][Sync] Configuring for: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys, reason: 3, current state: 0
+2026-12-05 12:32:13.566: [WARN][Sync] Crypto error data types: Passwords, Autofill Profiles, Autofill
+2026-12-05 12:32:13.571: [INFO][Sync] Configure, desired: Bookmarks, Preferences, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys; Allow fail: Passwords, Autofill Profiles, Autofill
+2026-12-05 12:32:13.571: [INFO][Sync] Loading: Bookmarks
+2026-12-05 12:32:13.571: [INFO][Sync] Loading: Preferences
+2026-12-05 12:32:13.571: [INFO][Sync] Loading: Extensions
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: Sessions
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: Extension settings
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: History Delete Directives
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: Device Info
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: User Consents
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: Web Apps
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: History
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: Saved Tab Group
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: WebAuthn Credentials
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: Edge Hub App Usage
+2026-12-05 12:32:13.572: [INFO][Sync] Loading: Edge Workspace
+2026-12-05 12:32:13.582: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:32:14.927: [INFO][Sync] Connection status changed to: 2
+2026-12-05 12:32:14.927: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Bookmarks
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Preferences
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Sessions
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for History Delete Directives
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for History
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Saved Tab Group
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for WebAuthn Credentials
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Edge Hub App Usage
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Edge Workspace
+2026-12-05 12:32:14.927: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 12:32:14.927: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:32:14.934: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 3
+2026-12-05 12:32:14.934: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 12:32:14.935: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 3
+2026-12-05 12:32:14.935: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 12:32:15.123: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:32:15.123: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:32:15.123: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 12:32:15.362: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 12:32:15.369: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 2
+2026-12-05 12:32:15.369: [INFO][Sync] Prepare to configure types: Bookmarks, Preferences, Extensions, Sessions, Extension settings, History Delete Directives, Send Tab To Self, Web Apps, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys
+2026-12-05 12:32:16.370: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:32:16.370: [INFO][Sync] Connection status changed to: 2
+2026-12-05 12:32:16.370: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Bookmarks, Preferences, Extensions, Sessions, Extension settings, History Delete Directives, Send Tab To Self, Web Apps, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys with reason: 3
+2026-12-05 12:32:16.370: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Bookmarks, Preferences, Extensions, Sessions, Extension settings, History Delete Directives, Send Tab To Self, Web Apps, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys
+2026-12-05 12:32:16.560: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:32:16.560: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:32:16.560: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 12:32:58.021: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 12:32:58.305: [INFO][Sync] Try to start sync engine
+2026-12-05 12:32:58.308: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 12:32:58.308: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 12:32:58.308: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 12:32:58.308: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 12:32:58.308: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 12:32:59.480: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:32:59.480: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:32:59.480: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 12:33:00.531: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:33:00.531: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:33:00.531: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 12:33:00.531: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:33:00.531: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 12:33:00.531: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 12:33:01.258: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 12:33:01.258: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 12:33:01.258: [WARN][Sync] Crypto error data types: 
+2026-12-05 12:33:01.262: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:33:01.262: [INFO][Sync] Loading: Extensions
+2026-12-05 12:33:01.262: [INFO][Sync] Loading: Extension settings
+2026-12-05 12:33:01.263: [INFO][Sync] Loading: Device Info
+2026-12-05 12:33:01.263: [INFO][Sync] Loading: User Consents
+2026-12-05 12:33:01.263: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 12:33:01.263: [INFO][Sync] Loading: Web Apps
+2026-12-05 12:33:01.270: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:33:01.977: [INFO][Sync] Started DataTypeManager configuration, reason: 5
+2026-12-05 12:33:01.977: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 1
+2026-12-05 12:33:01.995: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 12:33:01.995: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 12:33:01.995: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 12:33:01.995: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 12:33:01.995: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 12:33:01.995: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 12:33:01.995: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 12:33:01.995: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:33:01.995: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:33:01.995: [WARN][Sync]     Reconfigure requested while configuration ongoing.
+2026-12-05 12:33:01.995: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 2
+2026-12-05 12:33:01.995: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:33:01.995: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:33:01.995: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 5
+2026-12-05 12:33:01.995: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:33:01.995: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:33:01.995: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 12:33:01.995: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 5
+2026-12-05 12:33:01.996: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 12:33:02.308: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 12:33:02.311: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 12:33:02.311: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:33:02.311: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 5
+2026-12-05 12:33:02.311: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:33:02.561: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:33:02.566: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 12:33:02.566: [INFO][Sync]     Configuration completed, state: 7
+2026-12-05 12:33:02.566: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 12:33:02.574: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 12:34:10.851: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 12:34:11.229: [INFO][Sync] Try to start sync engine
+2026-12-05 12:34:11.268: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 12:34:11.268: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 12:34:11.268: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 12:34:11.268: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 12:34:11.293: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 12:34:12.537: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:34:12.537: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:34:12.537: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 12:34:12.582: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:34:12.582: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:34:12.582: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 12:34:12.582: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:34:12.582: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 12:34:12.582: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 12:34:13.406: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 12:34:13.406: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 12:34:13.406: [WARN][Sync] Crypto error data types: 
+2026-12-05 12:34:13.411: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:34:13.412: [INFO][Sync] Loading: Extensions
+2026-12-05 12:34:13.412: [INFO][Sync] Loading: Extension settings
+2026-12-05 12:34:13.412: [INFO][Sync] Loading: Device Info
+2026-12-05 12:34:13.412: [INFO][Sync] Loading: User Consents
+2026-12-05 12:34:13.412: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 12:34:13.412: [INFO][Sync] Loading: Web Apps
+2026-12-05 12:34:13.424: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:34:14.784: [INFO][Sync] Started DataTypeManager configuration, reason: 5
+2026-12-05 12:34:14.784: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 1
+2026-12-05 12:34:14.803: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 12:34:14.803: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 12:34:14.803: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 12:34:14.803: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 12:34:14.803: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 12:34:14.803: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 12:34:14.803: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 12:34:14.803: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:34:14.803: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:34:14.803: [WARN][Sync]     Reconfigure requested while configuration ongoing.
+2026-12-05 12:34:14.803: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 2
+2026-12-05 12:34:14.803: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:34:14.803: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:34:14.803: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 5
+2026-12-05 12:34:14.803: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:34:14.803: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:34:14.803: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 12:34:14.804: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 5
+2026-12-05 12:34:14.804: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 12:34:15.053: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 12:34:15.057: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 12:34:15.057: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:34:15.059: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 5
+2026-12-05 12:34:15.060: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:34:15.217: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:34:15.221: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 12:34:15.221: [INFO][Sync]     Configuration completed, state: 7
+2026-12-05 12:34:15.221: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 12:34:15.231: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 12:37:14.260: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 12:37:14.563: [INFO][Sync] Try to start sync engine
+2026-12-05 12:37:14.645: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 12:37:14.645: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 12:37:14.645: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 12:37:14.645: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 12:37:14.646: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 12:37:15.799: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:37:15.799: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:37:15.799: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 12:37:15.877: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:37:15.877: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:37:15.877: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 12:37:15.877: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:37:15.877: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 12:37:15.877: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 12:37:16.590: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 12:37:16.590: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 12:37:16.590: [WARN][Sync] Crypto error data types: 
+2026-12-05 12:37:16.593: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:37:16.593: [INFO][Sync] Loading: Extensions
+2026-12-05 12:37:16.593: [INFO][Sync] Loading: Extension settings
+2026-12-05 12:37:16.593: [INFO][Sync] Loading: Device Info
+2026-12-05 12:37:16.594: [INFO][Sync] Loading: User Consents
+2026-12-05 12:37:16.594: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 12:37:16.594: [INFO][Sync] Loading: Web Apps
+2026-12-05 12:37:16.598: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:37:17.531: [INFO][Sync] Connection status changed to: 2
+2026-12-05 12:37:17.532: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 12:37:17.532: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 12:37:17.532: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 12:37:17.532: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 12:37:17.532: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 12:37:17.532: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 12:37:17.532: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 12:37:17.532: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:37:17.537: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:37:17.537: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 12:37:17.540: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 3
+2026-12-05 12:37:17.540: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 12:37:17.692: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:37:17.692: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:37:17.692: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 12:37:17.998: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 12:37:18.001: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 12:37:18.001: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:37:18.391: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:37:18.391: [INFO][Sync] Connection status changed to: 2
+2026-12-05 12:37:18.392: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 3
+2026-12-05 12:37:18.392: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:37:18.543: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:37:18.548: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 12:37:18.548: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 12:37:18.548: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 12:37:19.058: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:37:19.058: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:37:19.058: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 12:37:19.338: [INFO][Sync] Connection status changed to: 2
+2026-12-05 12:37:19.338: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 12:37:20.182: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:37:20.182: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:37:20.182: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 12:37:20.292: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:37:20.292: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 12:37:21.053: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:37:21.053: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:37:21.053: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 12:37:21.053: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 12:37:21.053: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:39:34.002: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 12:39:34.286: [INFO][Sync] Try to start sync engine
+2026-12-05 12:39:34.291: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 12:39:34.292: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 12:39:34.292: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 12:39:34.292: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 12:39:34.292: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 12:39:35.296: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:39:35.296: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:39:35.297: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 12:39:35.445: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:39:35.445: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:39:35.445: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 12:39:35.445: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:39:35.446: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 12:39:35.446: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 12:39:36.174: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 12:39:36.174: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 12:39:36.174: [WARN][Sync] Crypto error data types: 
+2026-12-05 12:39:36.176: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:39:36.177: [INFO][Sync] Loading: Extensions
+2026-12-05 12:39:36.177: [INFO][Sync] Loading: Extension settings
+2026-12-05 12:39:36.177: [INFO][Sync] Loading: Device Info
+2026-12-05 12:39:36.177: [INFO][Sync] Loading: User Consents
+2026-12-05 12:39:36.177: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 12:39:36.177: [INFO][Sync] Loading: Web Apps
+2026-12-05 12:39:36.179: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:39:37.828: [INFO][Sync] Started DataTypeManager configuration, reason: 5
+2026-12-05 12:39:37.828: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 1
+2026-12-05 12:39:37.849: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 12:39:37.850: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 12:39:37.850: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 12:39:37.850: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 12:39:37.850: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 12:39:37.850: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 12:39:37.850: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 12:39:37.850: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:39:37.850: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:39:37.850: [WARN][Sync]     Reconfigure requested while configuration ongoing.
+2026-12-05 12:39:37.850: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 2
+2026-12-05 12:39:37.850: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:39:37.850: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:39:37.850: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 5
+2026-12-05 12:39:37.850: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:39:37.850: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:39:37.850: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 12:39:37.850: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 5
+2026-12-05 12:39:37.850: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 12:39:38.558: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 12:39:38.562: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 12:39:38.562: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:39:38.562: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 5
+2026-12-05 12:39:38.562: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:39:38.936: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:39:38.939: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 12:39:38.939: [INFO][Sync]     Configuration completed, state: 7
+2026-12-05 12:39:38.940: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 12:39:38.947: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 12:40:54.348: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 12:40:54.645: [INFO][Sync] Try to start sync engine
+2026-12-05 12:40:54.735: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 12:40:54.735: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 12:40:54.735: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 12:40:54.735: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 12:40:54.735: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 12:40:54.965: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:40:54.965: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:40:54.965: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 12:40:55.758: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:40:55.758: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:40:55.758: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 12:40:55.759: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:40:55.759: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 12:40:55.759: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 12:40:56.552: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 12:40:56.552: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 12:40:56.552: [WARN][Sync] Crypto error data types: 
+2026-12-05 12:40:56.553: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:40:56.554: [INFO][Sync] Loading: Extensions
+2026-12-05 12:40:56.554: [INFO][Sync] Loading: Extension settings
+2026-12-05 12:40:56.554: [INFO][Sync] Loading: Device Info
+2026-12-05 12:40:56.554: [INFO][Sync] Loading: User Consents
+2026-12-05 12:40:56.554: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 12:40:56.554: [INFO][Sync] Loading: Web Apps
+2026-12-05 12:40:56.559: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:40:57.352: [INFO][Sync] Started DataTypeManager configuration, reason: 5
+2026-12-05 12:40:57.352: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 1
+2026-12-05 12:40:57.468: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 12:40:57.468: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 12:40:57.468: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 12:40:57.468: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 12:40:57.468: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 12:40:57.468: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 12:40:57.468: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 12:40:57.468: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:40:57.468: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:40:57.468: [WARN][Sync]     Reconfigure requested while configuration ongoing.
+2026-12-05 12:40:57.468: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 2
+2026-12-05 12:40:57.468: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:40:57.468: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:40:57.468: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 5
+2026-12-05 12:40:57.468: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:40:57.468: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:40:57.469: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 12:40:57.469: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 5
+2026-12-05 12:40:57.469: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 12:40:57.696: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 12:40:57.701: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 12:40:57.701: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:40:57.701: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 5
+2026-12-05 12:40:57.702: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:40:57.945: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:40:57.949: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 12:40:57.949: [INFO][Sync]     Configuration completed, state: 7
+2026-12-05 12:40:57.949: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 12:40:57.954: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 12:41:03.362: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 12:41:03.639: [INFO][Sync] Try to start sync engine
+2026-12-05 12:41:03.702: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 12:41:03.702: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 12:41:03.702: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 12:41:03.702: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 12:41:03.714: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 12:41:04.106: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:41:04.107: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:41:04.107: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 12:41:04.925: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 12:41:04.925: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 12:41:04.926: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 12:41:04.926: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 12:41:04.926: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 12:41:04.926: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 12:41:05.300: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 12:41:05.300: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 12:41:05.300: [WARN][Sync] Crypto error data types: 
+2026-12-05 12:41:05.305: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:41:05.305: [INFO][Sync] Loading: Extensions
+2026-12-05 12:41:05.305: [INFO][Sync] Loading: Extension settings
+2026-12-05 12:41:05.306: [INFO][Sync] Loading: Device Info
+2026-12-05 12:41:05.306: [INFO][Sync] Loading: User Consents
+2026-12-05 12:41:05.306: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 12:41:05.306: [INFO][Sync] Loading: Web Apps
+2026-12-05 12:41:05.309: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:41:06.251: [INFO][Sync] Started DataTypeManager configuration, reason: 5
+2026-12-05 12:41:06.251: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 1
+2026-12-05 12:41:06.295: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 12:41:06.295: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 12:41:06.295: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 12:41:06.295: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 12:41:06.296: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 12:41:06.296: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 12:41:06.296: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 12:41:06.296: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:41:06.296: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:41:06.296: [WARN][Sync]     Reconfigure requested while configuration ongoing.
+2026-12-05 12:41:06.296: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 2
+2026-12-05 12:41:06.296: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 12:41:06.296: [INFO][Sync] All data types are ready for configure.
+2026-12-05 12:41:06.296: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 5
+2026-12-05 12:41:06.296: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 12:41:06.296: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 12:41:06.296: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 12:41:06.296: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 5
+2026-12-05 12:41:06.296: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 12:41:07.008: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 12:41:07.011: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 12:41:07.011: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:41:07.011: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 5
+2026-12-05 12:41:07.011: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:41:07.203: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 12:41:07.206: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 12:41:07.206: [INFO][Sync]     Configuration completed, state: 7
+2026-12-05 12:41:07.207: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 12:41:07.211: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 13:14:19.933: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:14:20.236: [INFO][Sync] Try to start sync engine
+2026-12-05 13:14:20.274: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 13:14:20.274: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:14:20.274: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 13:14:20.274: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 13:14:20.274: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 13:14:20.499: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:14:20.499: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:14:20.499: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:14:27.237: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:14:27.238: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:14:27.238: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:14:27.238: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:14:27.238: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:14:27.238: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 13:14:27.691: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:14:27.692: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 13:14:27.692: [WARN][Sync] Crypto error data types: 
+2026-12-05 13:14:27.695: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:14:27.696: [INFO][Sync] Loading: Extensions
+2026-12-05 13:14:27.696: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:14:27.696: [INFO][Sync] Loading: Device Info
+2026-12-05 13:14:27.696: [INFO][Sync] Loading: User Consents
+2026-12-05 13:14:27.697: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:14:27.697: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:14:27.702: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:14:30.851: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:14:31.141: [INFO][Sync] Try to start sync engine
+2026-12-05 13:14:31.147: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 13:14:31.147: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:14:31.147: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 13:14:31.147: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 13:14:31.147: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 13:14:32.203: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:14:32.203: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:14:32.203: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:14:32.294: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:14:32.294: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:14:32.294: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:14:32.294: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:14:32.294: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:14:32.294: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 13:14:32.728: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:14:32.729: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 13:14:32.729: [WARN][Sync] Crypto error data types: 
+2026-12-05 13:14:32.731: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:14:32.731: [INFO][Sync] Loading: Extensions
+2026-12-05 13:14:32.731: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:14:32.732: [INFO][Sync] Loading: Device Info
+2026-12-05 13:14:32.732: [INFO][Sync] Loading: User Consents
+2026-12-05 13:14:32.732: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:14:32.732: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:14:32.735: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:14:34.136: [INFO][Sync] Started DataTypeManager configuration, reason: 5
+2026-12-05 13:14:34.136: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 1
+2026-12-05 13:14:34.155: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 13:14:34.155: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 13:14:34.155: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 13:14:34.155: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 13:14:34.155: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 13:14:34.155: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 13:14:34.155: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 13:14:34.155: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:14:34.155: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:14:34.155: [WARN][Sync]     Reconfigure requested while configuration ongoing.
+2026-12-05 13:14:34.155: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 2
+2026-12-05 13:14:34.155: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:14:34.155: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:14:34.155: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 5
+2026-12-05 13:14:34.155: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:14:34.155: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:14:34.155: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 13:14:34.155: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 5
+2026-12-05 13:14:34.155: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 13:14:34.945: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 13:14:34.948: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 13:14:34.948: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:14:34.949: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 5
+2026-12-05 13:14:34.949: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:14:35.149: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:14:35.152: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 13:14:35.152: [INFO][Sync]     Configuration completed, state: 7
+2026-12-05 13:14:35.153: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 13:14:35.163: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 13:15:31.258: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:15:31.609: [INFO][Sync] Try to start sync engine
+2026-12-05 13:15:31.664: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 13:15:31.664: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:15:31.664: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 13:15:31.664: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 13:15:31.664: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 13:15:32.021: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:15:32.021: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:15:32.021: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:15:33.997: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:15:33.997: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:15:33.997: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:15:33.998: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:15:33.998: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:15:33.998: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 13:15:34.669: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:15:34.669: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 13:15:34.669: [WARN][Sync] Crypto error data types: 
+2026-12-05 13:15:34.680: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:15:34.680: [INFO][Sync] Loading: Extensions
+2026-12-05 13:15:34.680: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:15:34.681: [INFO][Sync] Loading: Device Info
+2026-12-05 13:15:34.681: [INFO][Sync] Loading: User Consents
+2026-12-05 13:15:34.681: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:15:34.681: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:15:34.702: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:15:36.017: [INFO][Sync] Started DataTypeManager configuration, reason: 5
+2026-12-05 13:15:36.017: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 1
+2026-12-05 13:15:36.115: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 13:15:36.115: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 13:15:36.115: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 13:15:36.115: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 13:15:36.115: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 13:15:36.115: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 13:15:36.115: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 13:15:36.115: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:15:36.115: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:15:36.115: [WARN][Sync]     Reconfigure requested while configuration ongoing.
+2026-12-05 13:15:36.115: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 2
+2026-12-05 13:15:36.115: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:15:36.115: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:15:36.115: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 5
+2026-12-05 13:15:36.115: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:15:36.116: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:15:36.116: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 13:15:36.116: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 5
+2026-12-05 13:15:36.116: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 13:15:36.616: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 13:15:36.623: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 13:15:36.623: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:15:36.625: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 5
+2026-12-05 13:15:36.628: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:15:36.875: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:15:36.880: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 13:15:36.880: [INFO][Sync]     Configuration completed, state: 7
+2026-12-05 13:15:36.880: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 13:15:36.886: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 13:17:52.487: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:17:52.850: [INFO][Sync] Try to start sync engine
+2026-12-05 13:17:52.900: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 13:17:52.900: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:17:52.900: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 13:17:52.900: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 13:17:52.900: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 13:17:53.648: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:17:53.648: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:17:53.648: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:17:55.280: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:17:55.280: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:17:55.280: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:17:55.281: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:17:55.281: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:17:55.281: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 13:17:56.869: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:17:56.870: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 13:17:56.870: [WARN][Sync] Crypto error data types: 
+2026-12-05 13:17:56.880: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:17:56.880: [INFO][Sync] Loading: Extensions
+2026-12-05 13:17:56.880: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:17:56.880: [INFO][Sync] Loading: Device Info
+2026-12-05 13:17:56.881: [INFO][Sync] Loading: User Consents
+2026-12-05 13:17:56.881: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:17:56.881: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:17:56.887: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:17:57.872: [INFO][Sync] Started DataTypeManager configuration, reason: 5
+2026-12-05 13:17:57.872: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 1
+2026-12-05 13:17:57.903: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 13:17:57.903: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 13:17:57.903: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 13:17:57.903: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 13:17:57.903: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 13:17:57.903: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 13:17:57.903: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 13:17:57.903: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:17:57.903: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:17:57.903: [WARN][Sync]     Reconfigure requested while configuration ongoing.
+2026-12-05 13:17:57.903: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 2
+2026-12-05 13:17:57.903: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:17:57.903: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:17:57.903: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 5
+2026-12-05 13:17:57.903: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:17:57.903: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:17:57.903: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 13:17:57.903: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 5
+2026-12-05 13:17:57.903: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 13:17:58.216: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 13:17:58.220: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 13:17:58.220: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:17:58.220: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 5
+2026-12-05 13:17:58.228: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:17:58.484: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:17:58.487: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 13:17:58.487: [INFO][Sync]     Configuration completed, state: 7
+2026-12-05 13:17:58.487: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 13:17:58.495: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 13:19:05.210: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:19:05.531: [INFO][Sync] Try to start sync engine
+2026-12-05 13:19:05.632: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 13:19:05.632: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:19:05.632: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 13:19:05.632: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 13:19:05.632: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 13:19:06.361: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:19:06.361: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:19:06.361: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:19:08.127: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:19:08.127: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:19:08.127: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:19:08.128: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:19:08.128: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:19:08.128: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 13:19:08.997: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:19:08.997: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 13:19:08.997: [WARN][Sync] Crypto error data types: 
+2026-12-05 13:19:09.005: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:19:09.006: [INFO][Sync] Loading: Extensions
+2026-12-05 13:19:09.006: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:19:09.006: [INFO][Sync] Loading: Device Info
+2026-12-05 13:19:09.006: [INFO][Sync] Loading: User Consents
+2026-12-05 13:19:09.006: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:19:09.006: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:19:09.014: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:19:10.812: [INFO][Sync] Connection status changed to: 2
+2026-12-05 13:19:10.813: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 13:19:10.813: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 13:19:10.813: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 13:19:10.813: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 13:19:10.813: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 13:19:10.813: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 13:19:10.814: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 13:19:10.814: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:19:10.820: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:19:10.820: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 13:19:10.822: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 3
+2026-12-05 13:19:10.822: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 13:19:11.042: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:19:11.042: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:19:11.042: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:19:11.313: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:19:11.313: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:19:11.313: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:19:13.080: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 13:19:13.088: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 13:19:13.089: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:29:51.817: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:29:52.079: [INFO][Sync] Try to start sync engine
+2026-12-05 13:29:52.085: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 13:29:52.086: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:29:52.086: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 13:29:52.086: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 13:29:52.086: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 13:29:52.385: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:29:52.385: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:29:52.386: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:29:55.046: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:29:55.046: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:29:55.046: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:29:55.046: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:29:55.046: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:29:55.046: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 13:29:55.428: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:29:55.428: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 13:29:55.429: [WARN][Sync] Crypto error data types: 
+2026-12-05 13:29:55.433: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:29:55.433: [INFO][Sync] Loading: Extensions
+2026-12-05 13:29:55.434: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:29:55.434: [INFO][Sync] Loading: Device Info
+2026-12-05 13:29:55.434: [INFO][Sync] Loading: User Consents
+2026-12-05 13:29:55.434: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:29:55.434: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:29:55.439: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:29:56.949: [INFO][Sync] Started DataTypeManager configuration, reason: 5
+2026-12-05 13:29:56.949: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 1
+2026-12-05 13:29:56.968: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 13:29:56.968: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 13:29:56.968: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 13:29:56.968: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 13:29:56.968: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 13:29:56.968: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 13:29:56.968: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 13:29:56.968: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:29:56.968: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:29:56.968: [WARN][Sync]     Reconfigure requested while configuration ongoing.
+2026-12-05 13:29:56.968: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 5, current state: 2
+2026-12-05 13:29:56.968: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:29:56.968: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:29:56.968: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 5
+2026-12-05 13:29:56.968: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:29:56.968: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:29:56.968: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 13:29:56.968: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 5
+2026-12-05 13:29:56.968: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 13:29:57.647: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 13:29:57.652: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 13:29:57.653: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:29:57.653: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 5
+2026-12-05 13:29:57.653: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:29:59.062: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:29:59.067: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 13:29:59.067: [INFO][Sync]     Configuration completed, state: 7
+2026-12-05 13:29:59.067: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 13:29:59.074: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 13:35:03.052: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:35:03.398: [INFO][Sync] Try to start sync engine
+2026-12-05 13:35:03.459: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 13:35:03.459: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:35:03.459: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 13:35:03.459: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 13:35:03.459: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 13:35:05.587: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:35:05.587: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:35:05.587: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:35:11.744: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:35:11.744: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:35:11.744: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:35:11.744: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:35:11.744: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:35:11.744: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 13:35:12.193: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:35:12.193: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 13:35:12.193: [WARN][Sync] Crypto error data types: 
+2026-12-05 13:35:12.198: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:35:12.199: [INFO][Sync] Loading: Extensions
+2026-12-05 13:35:12.199: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:35:12.200: [INFO][Sync] Loading: Device Info
+2026-12-05 13:35:12.200: [INFO][Sync] Loading: User Consents
+2026-12-05 13:35:12.200: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:35:12.200: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:35:12.206: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:39:29.803: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:39:30.252: [INFO][Sync] Try to start sync engine
+2026-12-05 13:39:30.319: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-12-05 13:39:30.319: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:39:30.319: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-12-05 13:39:30.319: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-12-05 13:39:30.334: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-12-05 13:39:32.881: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:39:32.881: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:39:32.881: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:39:32.963: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:39:32.963: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:39:32.963: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:39:32.963: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:39:32.964: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:39:32.964: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-12-05 13:39:34.151: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:39:34.151: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 3, current state: 0
+2026-12-05 13:39:34.151: [WARN][Sync] Crypto error data types: 
+2026-12-05 13:39:34.159: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:39:34.160: [INFO][Sync] Loading: Extensions
+2026-12-05 13:39:34.160: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:39:34.160: [INFO][Sync] Loading: Device Info
+2026-12-05 13:39:34.160: [INFO][Sync] Loading: User Consents
+2026-12-05 13:39:34.160: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:39:34.160: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:39:34.166: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:39:35.363: [INFO][Sync] Connection status changed to: 2
+2026-12-05 13:39:35.364: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 13:39:35.364: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-12-05 13:39:35.364: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-12-05 13:39:35.364: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-12-05 13:39:35.364: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-12-05 13:39:35.364: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-12-05 13:39:35.364: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-12-05 13:39:35.364: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:39:35.368: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:39:35.368: [INFO][Sync] Prepare to configure types: Device Info, Encryption Keys
+2026-12-05 13:39:35.380: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Device Info, Encryption Keys with reason: 3
+2026-12-05 13:39:35.380: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Device Info, Encryption Keys
+2026-12-05 13:39:35.712: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:39:35.712: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:39:35.712: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:39:36.067: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Device Info, Encryption Keys
+2026-12-05 13:39:36.075: [INFO][Sync] ConfigurationDone, failed: , succeeded: Device Info, Encryption Keys, remaining count: 1
+2026-12-05 13:39:36.075: [INFO][Sync] Prepare to configure types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:39:37.194: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:39:37.194: [INFO][Sync] Connection status changed to: 2
+2026-12-05 13:39:37.194: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys with reason: 3
+2026-12-05 13:39:37.194: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:39:38.017: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:39:38.017: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:39:38.017: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:39:38.082: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys
+2026-12-05 13:39:38.089: [INFO][Sync] ConfigurationDone, failed: , succeeded: Extensions, Extension settings, Send Tab To Self, Web Apps, Encryption Keys, remaining count: 0
+2026-12-05 13:39:38.089: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 13:39:38.089: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 13:39:39.016: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:39:39.016: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:39:39.016: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:39:39.264: [INFO][Sync] Connection status changed to: 2
+2026-12-05 13:39:39.264: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 13:39:39.264: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:39:39.264: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:39:40.730: [INFO][Sync] Connection status changed to: 2
+2026-12-05 13:45:14.738: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:45:15.190: [INFO][Sync] Try to start sync engine
+2026-12-05 13:45:15.497: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:45:15.497: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:45:15.497: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:45:15.512: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:45:15.512: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 13:45:15.512: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:45:15.521: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:45:15.521: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 13:45:15.523: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 13:45:15.524: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:45:15.524: [INFO][Sync] Loading: Extensions
+2026-12-05 13:45:15.524: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:45:15.524: [INFO][Sync] Loading: Device Info
+2026-12-05 13:45:15.524: [INFO][Sync] Loading: User Consents
+2026-12-05 13:45:15.524: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:45:15.524: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:45:16.133: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:45:16.133: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:45:16.133: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:45:16.134: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:45:16.135: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:45:16.135: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:45:16.135: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 13:45:16.135: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:45:16.135: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:45:16.135: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 13:45:16.135: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 13:45:16.135: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 13:45:16.141: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 13:45:18.198: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:45:18.198: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:45:18.198: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:45:18.198: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:45:18.198: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:55:02.492: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:55:02.968: [INFO][Sync] Try to start sync engine
+2026-12-05 13:55:03.199: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:55:03.199: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 13:55:03.199: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:55:03.205: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:55:03.206: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 13:55:03.209: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:55:03.209: [INFO][Sync] Loading: Extensions
+2026-12-05 13:55:03.209: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:55:03.209: [INFO][Sync] Loading: Device Info
+2026-12-05 13:55:03.209: [INFO][Sync] Loading: User Consents
+2026-12-05 13:55:03.209: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:55:03.209: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:55:03.215: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 13:55:03.235: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:55:03.235: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:55:03.235: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:55:04.068: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:55:04.068: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:55:04.068: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:55:04.068: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:55:04.068: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:55:04.068: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:55:04.068: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 13:55:04.069: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:55:04.069: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:55:04.069: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 13:55:04.069: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 13:55:04.069: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 13:55:04.073: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 13:55:14.398: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:55:14.398: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:55:14.398: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:55:14.399: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:55:14.399: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 13:56:32.682: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 13:56:33.157: [INFO][Sync] Try to start sync engine
+2026-12-05 13:56:33.519: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:56:33.519: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:56:33.519: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 13:56:33.563: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 13:56:33.563: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 13:56:33.563: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:56:33.577: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 13:56:33.577: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 13:56:33.577: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 13:56:33.582: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 13:56:33.582: [INFO][Sync] Loading: Extensions
+2026-12-05 13:56:33.582: [INFO][Sync] Loading: Extension settings
+2026-12-05 13:56:33.582: [INFO][Sync] Loading: Device Info
+2026-12-05 13:56:33.582: [INFO][Sync] Loading: User Consents
+2026-12-05 13:56:33.582: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 13:56:33.582: [INFO][Sync] Loading: Web Apps
+2026-12-05 13:56:34.207: [INFO][Sync] All data types are ready for configure.
+2026-12-05 13:56:34.207: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:56:34.207: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:56:34.207: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 13:56:34.207: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:56:34.207: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:56:34.207: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 13:56:34.207: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 13:56:34.207: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 13:56:34.207: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 13:56:34.207: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 13:56:34.208: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 13:56:34.215: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 13:56:34.296: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 13:56:34.296: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 13:56:34.296: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 13:56:34.296: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 13:56:34.296: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:01:49.389: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:01:49.934: [INFO][Sync] Try to start sync engine
+2026-12-05 14:01:50.568: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:01:50.574: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:01:50.574: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:01:50.582: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:01:50.582: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:01:50.582: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:01:50.587: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:01:50.587: [INFO][Sync] Loading: Extensions
+2026-12-05 14:01:50.587: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:01:50.588: [INFO][Sync] Loading: Device Info
+2026-12-05 14:01:50.588: [INFO][Sync] Loading: User Consents
+2026-12-05 14:01:50.588: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:01:50.588: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:01:50.681: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:01:50.681: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:01:50.681: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:01:52.250: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:01:52.250: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:01:52.250: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:01:52.250: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:01:52.250: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:01:52.251: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:01:52.251: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:01:52.251: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:01:52.251: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:01:52.251: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:01:52.251: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:01:52.251: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:01:52.260: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:01:58.282: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:01:58.282: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:01:58.282: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:01:58.282: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:01:58.282: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:12:08.757: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:12:09.199: [INFO][Sync] Try to start sync engine
+2026-12-05 14:12:09.284: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:12:09.284: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:12:09.284: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:12:09.297: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:12:09.297: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:12:09.297: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:12:09.304: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:12:09.304: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:12:09.306: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:12:09.306: [INFO][Sync] Loading: Extensions
+2026-12-05 14:12:09.306: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:12:09.307: [INFO][Sync] Loading: Device Info
+2026-12-05 14:12:09.307: [INFO][Sync] Loading: User Consents
+2026-12-05 14:12:09.307: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:12:09.307: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:12:09.332: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:12:10.238: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:12:10.239: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:12:10.239: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:12:10.240: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:12:10.240: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:12:10.240: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:12:10.240: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:12:10.240: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:12:10.240: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:12:10.240: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:12:10.240: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:12:10.240: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:12:10.245: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:12:12.345: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:12:12.345: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:12:12.345: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:12:12.345: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:12:12.345: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:13:02.503: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:13:03.149: [INFO][Sync] Try to start sync engine
+2026-12-05 14:13:03.753: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:13:03.753: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:13:03.753: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:13:03.824: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:13:03.824: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:13:03.824: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:13:03.833: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:13:03.833: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:13:03.838: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:13:03.838: [INFO][Sync] Loading: Extensions
+2026-12-05 14:13:03.838: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:13:03.838: [INFO][Sync] Loading: Device Info
+2026-12-05 14:13:03.838: [INFO][Sync] Loading: User Consents
+2026-12-05 14:13:03.838: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:13:03.838: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:13:03.838: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:13:04.769: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:13:04.769: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:13:04.769: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:13:04.769: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:13:04.769: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:13:04.769: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:13:04.769: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:13:04.769: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:13:04.770: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:13:04.770: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:13:04.770: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:13:04.770: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:13:04.774: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:13:05.007: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:13:05.007: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:13:05.007: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:13:05.012: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:13:05.012: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:15:03.576: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:15:04.054: [INFO][Sync] Try to start sync engine
+2026-12-05 14:15:04.732: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:15:04.732: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:15:04.732: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:15:04.755: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:15:04.755: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:15:04.755: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:15:04.762: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:15:04.762: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:15:04.762: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:15:04.764: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:15:04.764: [INFO][Sync] Loading: Extensions
+2026-12-05 14:15:04.764: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:15:04.764: [INFO][Sync] Loading: Device Info
+2026-12-05 14:15:04.764: [INFO][Sync] Loading: User Consents
+2026-12-05 14:15:04.764: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:15:04.764: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:15:05.638: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:15:05.638: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:15:05.638: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:15:05.639: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:15:05.639: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:15:05.639: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:15:05.639: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:15:05.639: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:15:05.639: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:15:05.639: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:15:05.639: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:15:05.639: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:15:05.643: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:15:06.321: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:15:06.321: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:15:06.321: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:15:06.321: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:15:06.321: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:16:30.766: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:16:31.227: [INFO][Sync] Try to start sync engine
+2026-12-05 14:16:31.630: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:16:31.630: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:16:31.630: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:16:31.636: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:16:31.636: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:16:31.636: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:16:31.643: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:16:31.643: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:16:31.644: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:16:31.648: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:16:31.648: [INFO][Sync] Loading: Extensions
+2026-12-05 14:16:31.648: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:16:31.648: [INFO][Sync] Loading: Device Info
+2026-12-05 14:16:31.648: [INFO][Sync] Loading: User Consents
+2026-12-05 14:16:31.648: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:16:31.648: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:16:32.084: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:16:32.085: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:16:32.085: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:16:32.085: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:16:32.085: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:16:32.085: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:16:32.086: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:16:32.086: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:16:32.086: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:16:32.086: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:16:32.086: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:16:32.086: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:16:32.098: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:16:32.226: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:16:32.226: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:16:32.226: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:16:32.226: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:16:32.226: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:17:40.011: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:17:40.457: [INFO][Sync] Try to start sync engine
+2026-12-05 14:17:40.575: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:17:40.575: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:17:40.575: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:17:40.583: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:17:40.583: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:17:40.586: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:17:40.586: [INFO][Sync] Loading: Extensions
+2026-12-05 14:17:40.586: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:17:40.586: [INFO][Sync] Loading: Device Info
+2026-12-05 14:17:40.586: [INFO][Sync] Loading: User Consents
+2026-12-05 14:17:40.586: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:17:40.586: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:17:40.667: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:17:41.259: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:17:41.259: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:17:41.259: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:17:41.259: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:17:41.259: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:17:41.259: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:17:41.259: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:17:41.259: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:17:41.259: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:17:41.260: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:17:41.260: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:17:41.260: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:17:41.265: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:17:41.329: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:17:41.329: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:17:41.329: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:17:43.071: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:17:43.071: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:17:43.071: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:17:43.071: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:17:43.071: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:18:55.252: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:18:55.694: [INFO][Sync] Try to start sync engine
+2026-12-05 14:18:55.805: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:18:55.806: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:18:55.806: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:18:55.827: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:18:55.827: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:18:55.827: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:18:55.833: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:18:55.833: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:18:55.838: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:18:55.839: [INFO][Sync] Loading: Extensions
+2026-12-05 14:18:55.839: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:18:55.839: [INFO][Sync] Loading: Device Info
+2026-12-05 14:18:55.839: [INFO][Sync] Loading: User Consents
+2026-12-05 14:18:55.839: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:18:55.839: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:18:55.845: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:18:56.530: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:18:56.530: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:18:56.530: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:18:56.530: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:18:56.530: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:18:56.530: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:18:56.530: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:18:56.530: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:18:56.530: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:18:56.530: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:18:56.530: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:18:56.530: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:18:56.534: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:18:56.543: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:18:56.543: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:18:56.544: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:18:56.544: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:18:56.544: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:19:27.407: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:19:27.915: [INFO][Sync] Try to start sync engine
+2026-12-05 14:19:28.326: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:19:28.326: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:19:28.326: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:19:28.336: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:19:28.336: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:19:28.336: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:19:28.343: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:19:28.343: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:19:28.347: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:19:28.348: [INFO][Sync] Loading: Extensions
+2026-12-05 14:19:28.348: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:19:28.348: [INFO][Sync] Loading: Device Info
+2026-12-05 14:19:28.348: [INFO][Sync] Loading: User Consents
+2026-12-05 14:19:28.348: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:19:28.348: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:19:28.349: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:19:28.604: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:19:28.606: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:19:28.606: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:19:28.606: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:19:28.606: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:19:28.606: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:19:28.606: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:19:28.606: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:19:28.606: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:19:28.606: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:19:28.606: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:19:28.606: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:19:28.611: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:19:28.883: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:19:28.883: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:19:28.883: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:19:28.883: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:19:28.883: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:20:37.364: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:20:37.900: [INFO][Sync] Try to start sync engine
+2026-12-05 14:20:38.903: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:20:38.903: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:20:38.903: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:20:38.919: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:20:38.919: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:20:38.919: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:20:38.937: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:20:38.937: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:20:38.938: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:20:38.944: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:20:38.944: [INFO][Sync] Loading: Extensions
+2026-12-05 14:20:38.944: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:20:38.945: [INFO][Sync] Loading: Device Info
+2026-12-05 14:20:38.945: [INFO][Sync] Loading: User Consents
+2026-12-05 14:20:38.945: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:20:38.945: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:20:40.050: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:20:40.051: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:20:40.051: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:20:40.051: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:20:40.051: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:20:40.051: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:20:40.051: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:20:40.051: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:20:40.051: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:20:40.051: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:20:40.051: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:20:40.051: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:20:40.061: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:20:40.277: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:20:40.277: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:20:40.277: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:20:40.277: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:20:40.277: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:21:25.996: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:21:26.961: [INFO][Sync] Try to start sync engine
+2026-12-05 14:21:27.951: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:21:27.951: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:21:27.951: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:21:28.036: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:21:28.036: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:21:28.036: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:21:28.048: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:21:28.049: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:21:28.049: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:21:28.052: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:21:28.052: [INFO][Sync] Loading: Extensions
+2026-12-05 14:21:28.053: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:21:28.053: [INFO][Sync] Loading: Device Info
+2026-12-05 14:21:28.053: [INFO][Sync] Loading: User Consents
+2026-12-05 14:21:28.053: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:21:28.053: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:21:29.616: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:21:29.617: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:21:29.617: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:21:29.617: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:21:29.617: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:21:29.617: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:21:29.617: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:21:29.617: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:21:29.617: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:21:29.617: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:21:29.617: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:21:29.618: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:21:29.628: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:21:29.836: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:21:29.836: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:21:29.836: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:21:29.837: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:21:29.837: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:22:32.430: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:22:32.979: [INFO][Sync] Try to start sync engine
+2026-12-05 14:22:33.094: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:22:33.094: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:22:33.094: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:22:33.123: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:22:33.123: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:22:33.123: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:22:33.129: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:22:33.129: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:22:33.132: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:22:33.133: [INFO][Sync] Loading: Extensions
+2026-12-05 14:22:33.133: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:22:33.133: [INFO][Sync] Loading: Device Info
+2026-12-05 14:22:33.133: [INFO][Sync] Loading: User Consents
+2026-12-05 14:22:33.133: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:22:33.133: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:22:33.377: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:22:34.825: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:22:34.825: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:22:34.825: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:22:34.825: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:22:34.826: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:22:34.826: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:22:34.826: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:22:34.826: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:22:34.826: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:22:34.826: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:22:34.826: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:22:34.826: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:22:34.830: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:22:34.843: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:22:34.843: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:22:34.843: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:22:34.843: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:22:34.843: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:23:12.616: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:23:13.169: [INFO][Sync] Try to start sync engine
+2026-12-05 14:23:13.314: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:23:13.314: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:23:13.314: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:23:13.334: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:23:13.334: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:23:13.334: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:23:13.345: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:23:13.345: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:23:13.349: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:23:13.349: [INFO][Sync] Loading: Extensions
+2026-12-05 14:23:13.349: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:23:13.349: [INFO][Sync] Loading: Device Info
+2026-12-05 14:23:13.349: [INFO][Sync] Loading: User Consents
+2026-12-05 14:23:13.349: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:23:13.349: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:23:13.768: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:23:15.229: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:23:15.230: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:23:15.230: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:23:15.230: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:23:15.230: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:23:15.230: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:23:15.230: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:23:15.230: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:23:15.230: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:23:15.230: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:23:15.230: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:23:15.230: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:23:15.240: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:23:23.335: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:23:23.335: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:23:23.335: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:23:23.337: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:23:23.337: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:23:51.153: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:23:51.698: [INFO][Sync] Try to start sync engine
+2026-12-05 14:23:52.228: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:23:52.228: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:23:52.228: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:23:52.267: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:23:52.267: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:23:52.267: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:23:52.276: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:23:52.276: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:23:52.280: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:23:52.280: [INFO][Sync] Loading: Extensions
+2026-12-05 14:23:52.280: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:23:52.280: [INFO][Sync] Loading: Device Info
+2026-12-05 14:23:52.280: [INFO][Sync] Loading: User Consents
+2026-12-05 14:23:52.280: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:23:52.280: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:23:52.334: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:23:53.427: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:23:53.427: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:23:53.427: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:23:53.427: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:23:53.427: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:23:53.488: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:23:53.488: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:23:53.488: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:23:53.488: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:23:53.488: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:23:53.488: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:23:53.488: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:23:53.488: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:23:53.488: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:23:53.488: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:23:53.488: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:23:53.489: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:23:53.496: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:27:26.759: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:27:27.244: [INFO][Sync] Try to start sync engine
+2026-12-05 14:27:27.457: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:27:27.457: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:27:27.457: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:27:27.544: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:27:27.544: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:27:27.544: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:27:27.552: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:27:27.552: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:27:27.552: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:27:27.557: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:27:27.557: [INFO][Sync] Loading: Extensions
+2026-12-05 14:27:27.557: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:27:27.557: [INFO][Sync] Loading: Device Info
+2026-12-05 14:27:27.557: [INFO][Sync] Loading: User Consents
+2026-12-05 14:27:27.557: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:27:27.557: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:27:28.125: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:27:28.125: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:27:28.125: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:27:28.125: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:27:28.125: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:27:28.125: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:27:28.126: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:27:28.126: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:27:28.126: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:27:28.126: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:27:28.126: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:27:28.126: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:27:28.130: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:27:28.170: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:27:28.170: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:27:28.170: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:27:28.170: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:27:28.170: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-12-05 14:27:59.265: [INFO][Sync] SyncState after authenticated was: FeatureNotSetup
+2026-12-05 14:27:59.700: [INFO][Sync] Try to start sync engine
+2026-12-05 14:28:00.115: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-12-05 14:28:00.115: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-12-05 14:28:00.115: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:28:00.124: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-12-05 14:28:00.124: [INFO][Sync] Configuring for: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys, reason: 4, current state: 0
+2026-12-05 14:28:00.124: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-12-05 14:28:00.129: [INFO][Sync] Configure, desired: Extensions, Extension settings, Device Info, User Consents, Send Tab To Self, Web Apps, Encryption Keys; Allow fail: 
+2026-12-05 14:28:00.129: [INFO][Sync] Loading: Extensions
+2026-12-05 14:28:00.129: [INFO][Sync] Loading: Extension settings
+2026-12-05 14:28:00.129: [INFO][Sync] Loading: Device Info
+2026-12-05 14:28:00.129: [INFO][Sync] Loading: User Consents
+2026-12-05 14:28:00.129: [INFO][Sync] Loading: Send Tab To Self
+2026-12-05 14:28:00.129: [INFO][Sync] Loading: Web Apps
+2026-12-05 14:28:00.635: [INFO][Sync] All data types are ready for configure.
+2026-12-05 14:28:00.635: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:28:00.635: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:28:00.636: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:28:00.636: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:28:00.636: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-12-05 14:28:00.641: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-12-05 14:28:00.641: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:28:00.641: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:28:00.645: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-12-05 14:28:00.645: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-12-05 14:28:00.645: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-12-05 14:28:00.646: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-12-05 14:28:00.646: [INFO][Sync]     Configuration completed, state: 3
+2026-12-05 14:28:00.646: [INFO][Sync] Configured DataTypeManager: Ok
+2026-12-05 14:28:00.650: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-12-05 14:28:00.686: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-12-05 14:28:00.686: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-12-05 14:28:00.686: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-12-05 14:28:00.686: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-12-05 14:28:00.686: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
