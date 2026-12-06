@@ -15,6 +15,14 @@ export default defineConfig({
 				},
 			},
 			customCss: ['./src/custom.css'],
+			head: [
+				// 51la 访问统计（全站内页；id/ck 见 51la V6 应用「孟工智库」）
+				{
+					tag: 'script',
+					attrs: { charset: 'UTF-8', id: 'LA_COLLECT', src: 'https://sdk.51.la/js-sdk-pro.min.js' },
+				},
+				{ tag: 'script', content: 'LA.init({id:"3S3DPhq42QU184H",ck:"3S3DPhq42QU184H"});' },
+			],
 			description: '只发实测过的：AI 趋势关联分析、AI 切身实测项目、生活实感与纠偏。要想安逸先 AI。',
 			components: {
 				Footer: './src/components/Footer.astro',
