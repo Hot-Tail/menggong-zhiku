@@ -1,0 +1,7 @@
+# 全站安全响应头（2026-12-06 孟工拍板「补头」）
+# 依赖 ESA Pages 对 _headers 规则文件的支持（对标 Cloudflare Pages 约定，未官方核实——
+# 若平台不支持，本文件仅作为公开静态文件存在，无害；备选路径=ESA 控制台规则引擎）
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
