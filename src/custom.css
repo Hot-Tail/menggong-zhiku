@@ -142,26 +142,6 @@ body::before {
 	color: var(--sl-color-fg-muted);
 }
 
-/* ③ 透明域名水印：全站极淡斜排平铺，fixed 覆盖层+pointer-events 穿透不挡交互。
-   目标场景=截图/洗稿图取证：文字复制由首发行+页脚版权行覆盖，图片级复制由水印覆盖。
-   透明度宁淡勿浓（孟工定「不影响正常阅读」）：浅色 4% / 暗色 3%，暗色白字略降防浮感。
-   SVG data-URI 内 fill 浅色=墨绿 green-900 #233c2c，暗色=白 */
-:root {
-	--wm-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='140'%3E%3Ctext x='130' y='70' font-size='15' font-family='Arial,sans-serif' fill='%23233c2c' text-anchor='middle' transform='rotate(-30 130 70)'%3Ehottail.cn%3C/text%3E%3C/svg%3E");
-}
-[data-theme='dark'] {
-	--wm-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='140'%3E%3Ctext x='130' y='70' font-size='15' font-family='Arial,sans-serif' fill='%23ffffff' text-anchor='middle' transform='rotate(-30 130 70)'%3Ehottail.cn%3C/text%3E%3C/svg%3E");
-}
-body::after {
-	content: '';
-	position: fixed;
-	inset: 0;
-	pointer-events: none;
-	z-index: 2000; /* 进度条(999)与导航(menu:5/navbar:10)之上、模态之下；非交互层 */
-	background-image: var(--wm-img);
-	background-repeat: repeat;
-	opacity: 0.04;
-}
-[data-theme='dark'] body::after {
-	opacity: 0.03;
-}
+/* ③ 透明域名水印：正本 src/styles/watermark.css，双挂载——
+   astro.config customCss 数组（Starlight 内页）+ index.astro frontmatter import（首页自足页）；
+   调参只改 watermark.css 一处。（@import 方案废弃：customCss 单文件处理不内联，12-06 实证内页丢失） */

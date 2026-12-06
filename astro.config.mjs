@@ -14,7 +14,7 @@ export default defineConfig({
 					lang: 'zh-CN',
 				},
 			},
-			customCss: ['./src/custom.css'],
+			customCss: ['./src/custom.css', './src/styles/watermark.css'], // watermark 独立挂载（@import 在 customCss 单文件处理中不内联，12-06 实证内页丢失）
 			head: [
 				// 51la 访问统计（全站内页；id/ck 见 51la V6 应用「孟工智库」）
 				{

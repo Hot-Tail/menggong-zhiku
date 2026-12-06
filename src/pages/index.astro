@@ -5,6 +5,7 @@
 // 最新标题：构建时从 docs collection 自动拉取，栏目无文章时不渲染（优雅降级）
 import { getCollection } from 'astro:content';
 import { ClientRouter } from 'astro:transitions'; // 页面过渡（2026-12-05 三件套之一；astro 7.3.8 本机 types 实锤 API）
+import '../styles/watermark.css'; // 透明域名水印（首页自足页不加载 custom.css，单挂覆盖层）
 
 const allDocs = await getCollection('docs');
 const pick = (dir: string, n = 3) =>
