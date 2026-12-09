@@ -104,6 +104,51 @@ const projectCount = countIn('projects');
         position: absolute; width: 1px; height: 1px; margin: -1px;
         padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
       }
+      .card {
+        flex: 1 1 320px;
+        border: 1px solid var(--accent-12); border-left: 4px solid var(--accent); border-radius: 9px;
+        padding: 1.5rem 1.4rem; background: var(--accent-08);
+        box-shadow: 0 1px 4px var(--accent-12);
+        transition: all 0.2s;
+      }
+      .card:hover { box-shadow: 0 4px 16px var(--accent-12); border-color: var(--accent-hover); }
+      .card { position: relative; cursor: pointer; }
+      .card h2 a::after { content: ''; position: absolute; inset: 0; } /* 拉伸链接：点击区铺满整卡 */
+      .card:hover h2 a { color: var(--accent); } /* 进卡即标题变绿=整卡可点的视觉提示 */
+      .card-list a { position: relative; z-index: 1; } /* 未来文章标题链接浮于拉伸层之上，保住自身可点 */
+      .card h2 { font-size: 1.25rem; margin-bottom: 0.55rem; color: var(--ink-strong); }
+      .card h2 a:hover { color: var(--accent); }
+      .card-list { list-style: none; margin-top: 0.5rem; }
+      .card-list li {
+        font-size: 0.8125rem; color: var(--ink-body); line-height: 1.9;
+        padding-left: 1em; position: relative;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      }
+      .card-list li::before { content: "·"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+      .card-list a:hover { color: var(--accent); }
+      .stats {
+        max-width: 860px; margin: 1.75rem auto 0; width: 100%; padding: 0 1.5rem;
+      }
+      .stats-inner {
+        background: var(--accent-12); color: var(--ink); text-align: center;
+        border-radius: 6px; padding: 0.7rem 1.5rem; font-size: 0.875rem;
+      }
+      .stats-inner strong { color: var(--ink-strong); font-weight: 700; }
+      .footer {
+        margin-top: auto; border-top: 1px solid var(--line);
+        background: var(--bg); padding: 1.2rem 1.5rem;
+        text-align: center; font-size: 13px; color: var(--ink-muted); line-height: 2;
+      }
+      .footer-inner { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem; }
+      .footer a { color: var(--ink-muted); display: inline-flex; align-items: center; gap: 4px; } /* flex 居中对齐内页（2026-12-05 图标高低观感根修：vertical-align middle 在 13px 行内偏下 2.5px） */
+      .footer a:hover { color: var(--accent); }
+      .cards {
+        display: flex; gap: 1.25rem; flex-wrap: wrap;
+        max-width: 860px; margin: 2.25rem auto 0; width: 100%; padding: 0 1.5rem;
+      }
+    </style>
+    <style is:global>
+      /* 跑马灯 CSS 全局化（2026-12-09）：JS 热更新动态节点无 data-astro-cid 属性，scoped 选择器不命中会丢 width:100cqw（接缝文字相连+速度变慢根因）；notice 系列与 marquee 类名为首页专用，全局化无冲突 */
       .notice {
         position: sticky; top: 0; z-index: 20;
         width: 100%; padding: 0.6rem 0;
@@ -151,48 +196,6 @@ const projectCount = countIn('projects');
         to { transform: translateX(-50%); } /* 位移一半=一个单元（文字+屏宽间隔）：衔接点严格对齐 */
       }
       @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } } /* 减动效偏好：停滚保静态 */
-      .cards {
-        display: flex; gap: 1.25rem; flex-wrap: wrap;
-        max-width: 860px; margin: 2.25rem auto 0; width: 100%; padding: 0 1.5rem;
-      }
-      .card {
-        flex: 1 1 320px;
-        border: 1px solid var(--accent-12); border-left: 4px solid var(--accent); border-radius: 9px;
-        padding: 1.5rem 1.4rem; background: var(--accent-08);
-        box-shadow: 0 1px 4px var(--accent-12);
-        transition: all 0.2s;
-      }
-      .card:hover { box-shadow: 0 4px 16px var(--accent-12); border-color: var(--accent-hover); }
-      .card { position: relative; cursor: pointer; }
-      .card h2 a::after { content: ''; position: absolute; inset: 0; } /* 拉伸链接：点击区铺满整卡 */
-      .card:hover h2 a { color: var(--accent); } /* 进卡即标题变绿=整卡可点的视觉提示 */
-      .card-list a { position: relative; z-index: 1; } /* 未来文章标题链接浮于拉伸层之上，保住自身可点 */
-      .card h2 { font-size: 1.25rem; margin-bottom: 0.55rem; color: var(--ink-strong); }
-      .card h2 a:hover { color: var(--accent); }
-      .card-list { list-style: none; margin-top: 0.5rem; }
-      .card-list li {
-        font-size: 0.8125rem; color: var(--ink-body); line-height: 1.9;
-        padding-left: 1em; position: relative;
-        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-      }
-      .card-list li::before { content: "·"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
-      .card-list a:hover { color: var(--accent); }
-      .stats {
-        max-width: 860px; margin: 1.75rem auto 0; width: 100%; padding: 0 1.5rem;
-      }
-      .stats-inner {
-        background: var(--accent-12); color: var(--ink); text-align: center;
-        border-radius: 6px; padding: 0.7rem 1.5rem; font-size: 0.875rem;
-      }
-      .stats-inner strong { color: var(--ink-strong); font-weight: 700; }
-      .footer {
-        margin-top: auto; border-top: 1px solid var(--line);
-        background: var(--bg); padding: 1.2rem 1.5rem;
-        text-align: center; font-size: 13px; color: var(--ink-muted); line-height: 2;
-      }
-      .footer-inner { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem; }
-      .footer a { color: var(--ink-muted); display: inline-flex; align-items: center; gap: 4px; } /* flex 居中对齐内页（2026-12-05 图标高低观感根修：vertical-align middle 在 13px 行内偏下 2.5px） */
-      .footer a:hover { color: var(--accent); }
     </style>
   </head>
   <body>
