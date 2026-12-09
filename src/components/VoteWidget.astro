@@ -1,0 +1,156 @@
+---
+// 文章投票组件 v1（2026-12-09）：三按钮 + 投后百分比条；匿名、已投只读、零经营（无跳转无 CTA）
+// 设计约束：JS 只改 class/textContent/ disabled，不创建/删除节点（scoped 样式安全——2026-12-09 跑马灯教训）
+// 已投判定：localStorage 标记（前端主判）+ 服务端 HttpOnly Cookie/IP 哈希（后端兜底，前端不可读）
+const { articleId } = Astro.props;
+const OPTIONS = [
+  { id: "a", label: "买断派" },
+  { id: "b", label: "订阅派" },
+  { id: "c", label: "免费派" },
+];
+---
+<div class="vote-widget" data-aid={articleId}>
+  <p class="vote-title">看完这篇，你的立场？</p>
+  <div class="vote-buttons">
+    {OPTIONS.map((o) => (
+      <button type="button" class="vote-btn" data-opt={o.id}>
+        <span class="vote-label">{o.label}</span>
+        <span class="vote-pct" data-pct={o.id}></span>
+      </button>
+    ))}
+  </div>
+  <p class="vote-note">匿名投票，不采集任何个人信息 · 已投不可改</p>
+</div>
+
+<script>
+  const root = document.querySelector<HTMLElement>(".vote-widget");
+  if (root) {
+    const aid = root.dataset.aid || "";
+    const lsKey = "mkz_voted_" + aid;
+    const btns = root.querySelectorAll<HTMLButtonElement>(".vote-btn");
+    const note = root.querySelector<HTMLElement>(".vote-note");
+
+    const render = (counts: Record<string, number>, myOpt: string | null) => {
+      const total = (counts.a || 0) + (counts.b || 0) + (counts.c || 0);
+      btns.forEach((b) => {
+        const opt = b.dataset.opt || "";
+        const n = counts[opt] || 0;
+        const pct = total > 0 ? Math.round((n / total) * 100) : 0;
+        const pctEl = b.querySelector<HTMLElement>(".vote-pct");
+        if (pctEl) pctEl.textContent = total > 0 ? pct + "%" : "";
+        b.disabled = true;
+        b.classList.toggle("is-mine", myOpt === opt);
+        b.classList.toggle("has-voted", myOpt !== null);
+      });
+      if (note && myOpt !== null) note.textContent = "已记录你的立场 · 匿名投票，不采集任何个人信息";
+    };
+
+    const markVoted = (counts: Record<string, number>, opt: string) => {
+      try { localStorage.setItem(lsKey, opt); } catch (e) {}
+      render(counts, opt);
+    };
+
+    fetch("/api/vote?articleId=" + encodeURIComponent(aid))
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!d || !d.ok) return;
+        let myOpt: string | null = null;
+        try { myOpt = localStorage.getItem(lsKey); } catch (e) {}
+        if (myOpt) {
+          render(d.counts || {}, myOpt); // 已投：只读展示
+        } else {
+          render(d.counts || {}, null);
+          btns.forEach((b) => (b.disabled = false)); // 未投：开放投票（此时显示当前票数，按钮可点）
+          if (note) note.textContent = "匿名投票，不采集任何个人信息 · 点击即投";
+          btns.forEach((b) => {
+            b.addEventListener("click", () => {
+              const opt = b.dataset.opt || "";
+              btns.forEach((x) => (x.disabled = true));
+              fetch("/api/vote", {
+                method: "POST",
+                headers: { "content-type": "application/json" },
+                body: JSON.stringify({ articleId: aid, option: opt }),
+              })
+                .then((r) => (r.ok ? r.json() : null))
+                .then((res) => {
+                  if (res && res.ok) markVoted(res.counts || {}, opt);
+                  else {
+                    btns.forEach((x) => (x.disabled = false));
+                    if (note) note.textContent = "投票暂时没成功，刷新页面再试试";
+                  }
+                })
+                .catch(() => {
+                  btns.forEach((x) => (x.disabled = false));
+                  if (note) note.textContent = "网络异常，稍后再试";
+                });
+            });
+          });
+        }
+      })
+      .catch(() => {
+        if (note) note.textContent = "投票服务暂时不可用";
+      });
+  }
+</script>
+
+<style>
+  .vote-widget {
+    margin: 2.5rem 0 1rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 8px;
+  }
+  .vote-title {
+    font-weight: 600;
+    margin-bottom: 0.9rem;
+  }
+  .vote-buttons {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .vote-btn {
+    flex: 1 1 30%;
+    min-width: 96px;
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.9rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 6px;
+    background: transparent;
+    color: var(--sl-color-text);
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  .vote-btn:hover:not(:disabled) {
+    border-color: var(--sl-color-accent);
+    color: var(--sl-color-accent);
+  }
+  .vote-btn:disabled {
+    cursor: default;
+    opacity: 0.85;
+  }
+  .vote-btn.has-voted {
+    position: relative;
+    overflow: hidden;
+  }
+  .vote-btn.is-mine {
+    border-color: var(--sl-color-accent);
+    font-weight: 600;
+  }
+  .vote-pct {
+    font-variant-numeric: tabular-nums;
+    color: var(--sl-color-gray-3);
+    font-size: 0.85rem;
+  }
+  .vote-btn.is-mine .vote-pct {
+    color: var(--sl-color-accent);
+  }
+  .vote-note {
+    margin-top: 0.75rem;
+    font-size: 0.8125rem;
+    color: var(--sl-color-gray-3);
+  }
+</style>
