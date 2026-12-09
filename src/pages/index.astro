@@ -6,6 +6,7 @@
 import { getCollection } from 'astro:content';
 import { ClientRouter } from 'astro:transitions'; // 页面过渡（2026-12-05 三件套之一；astro 7.3.8 本机 types 实锤 API）
 import '../styles/watermark.css'; // 透明域名水印（首页自足页不加载 custom.css，单挂覆盖层）
+import noticeData from '../data/notice.json'; // 公告打底数据（构建时渲染；KV 热更新见页尾 script，2026-12-09）
 
 const allDocs = await getCollection('docs');
 const pick = (dir: string, n = 3) =>
@@ -197,20 +198,57 @@ const projectCount = countIn('projects');
   <body>
     <h1 class="visually-hidden">孟工智库</h1>
     <main>
-    <!-- 公告位：跑马灯（右→左循环，2026-12-05 孟工拍板 C 案）；最多 1-2 条，带日期；无公告时整块留空；第二份 aria-hidden 供无缝循环 -->
+    <!-- 公告位：跑马灯（右→左循环，2026-12-05 孟工拍板 C 案）；数据源=src/data/notice.json 打底，KV notice:current 热更新覆盖（2026-12-09）；第二份 aria-hidden 供无缝循环 -->
     <div class="notice">
       <div class="marquee">
         <div class="marquee-track">
-          <div class="notice-group">
-            <span class="notice-item"><span class="notice-badge">公告</span><a href="/radar/">AI 雷达首批 5 篇整理中 · AI 实测电视项目页即上</a></span>
-          </div>
-          <div class="notice-group" aria-hidden="true">
-            <span class="notice-item"><span class="notice-badge">公告</span><a href="/radar/">AI 雷达首批 5 篇整理中 · AI 实测电视项目页即上</a></span>
-          </div>
+          {[false, true].map((hidden) => (
+            <div class="notice-group" aria-hidden={hidden ? 'true' : undefined}>
+              {noticeData.map((n) => (
+                <span class="notice-item"><span class="notice-badge">{n.badge}</span><a href={n.href}>{n.text}</a></span>
+              ))}
+            </div>
+          ))}
         </div>
       </div>
       <button class="theme-toggle" type="button" aria-label="切换深浅色模式" onclick="mkzToggleTheme()">🌙</button>
     </div>
+    <script>
+      // 公告热更新：打底=构建时 notice.json；/api/notice 内容不同才替换（静态打底+KV 覆盖；API 挂=打底兜底不白屏）
+      import noticeData from '../data/notice.json';
+      fetch('/api/notice')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => {
+          if (!d || !d.ok || !Array.isArray(d.items) || d.items.length === 0) return;
+          if (JSON.stringify(d.items) === JSON.stringify(noticeData)) return;
+          const track = document.querySelector('.marquee-track');
+          if (!track) return;
+          track.style.animation = 'none';
+          track.innerHTML = '';
+          for (const hidden of [false, true]) {
+            const g = document.createElement('div');
+            g.className = 'notice-group';
+            if (hidden) g.setAttribute('aria-hidden', 'true');
+            for (const n of d.items) {
+              const s = document.createElement('span');
+              s.className = 'notice-item';
+              const b = document.createElement('span');
+              b.className = 'notice-badge';
+              b.textContent = n.badge || '公告';
+              const a = document.createElement('a');
+              a.href = n.href || '#';
+              a.textContent = n.text;
+              s.appendChild(b);
+              s.appendChild(a);
+              g.appendChild(s);
+            }
+            track.appendChild(g);
+          }
+          void track.offsetWidth; // 强制重排后恢复动画，接缝重对齐
+          track.style.animation = '';
+        })
+        .catch(() => {});
+    </script>
 
     <div class="cards">
       <div class="card">
