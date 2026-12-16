@@ -134,6 +134,11 @@ const projectCount = countIn('projects');
         border-radius: 6px; padding: 0.7rem 1.5rem; font-size: 0.875rem;
       }
       .stats-inner strong { color: var(--ink-strong); font-weight: 700; }
+      .about-strip { text-align: center; margin: 4vh 0 2vh; line-height: 2; font-size: 13px; color: var(--ink-muted); }
+      .about-strip .tagline { font-size: 13px; color: var(--ink-muted); margin: 0 0 6px; }
+      .about-strip .channels { margin: 0; font-size: 13px; }
+      .about-strip .channels a { color: var(--ink-muted); }
+      .about-strip .channels a:hover { color: var(--accent); }
       .footer {
         margin-top: auto; border-top: 1px solid var(--line);
         background: var(--bg); padding: 1.2rem 1.5rem;
@@ -281,6 +286,10 @@ const projectCount = countIn('projects');
         <div class="stats-inner"><strong>{projectCount}</strong> 个实测项目 · <strong>{radarCount}</strong> 篇深度分析 · 持续更新</div>
       </div>
     )}
+      <div class="about-strip">
+        <p class="tagline">从业 18 年的 IT 工程师，实操过程与选型判断记录。</p>
+        <p class="channels"><a href="/about/">关于</a></p><!-- 预留: 小红书/公众号/抖音 图标位,开一个加一个 -->
+      </div>
     </main>
 
     <footer class="footer">
