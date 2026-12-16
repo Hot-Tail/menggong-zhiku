@@ -145,3 +145,8 @@ body::before {
 /* ③ 透明域名水印：正本 src/styles/watermark.css，双挂载——
    astro.config customCss 数组（Starlight 内页）+ index.astro frontmatter import（首页自足页）；
    调参只改 watermark.css 一处。（@import 方案废弃：customCss 单文件处理不内联，12-06 实证内页丢失） */
+
+/* ④ 长文行宽收窄（2026-12-10 孟工拍板）：Starlight 默认 45rem→42rem（约 42 汉字/行，30-40 建议区间上沿） */
+:root {
+	--sl-content-width: 42rem;
+}

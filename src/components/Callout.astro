@@ -1,0 +1,38 @@
+---
+// 判断标注卡 v1（2026-12-10）：判断/事实物理分层的视觉语言——绿线+浅底=「这是我的判断」
+// 通用组件：type="judgment"（作者判断）默认；后续可扩 type
+// 用法：<Callout>判断内容（markdown 写在 slot 里）</Callout>
+const { type = "judgment" } = Astro.props;
+const labelMap: Record<string, string> = { judgment: "我的判断" };
+const label = labelMap[type] ?? type;
+---
+<aside class={`callout callout-${type}`}>
+  <span class="callout-badge">{label}</span>
+  <div class="callout-body">
+    <slot />
+  </div>
+</aside>
+
+<style>
+  .callout {
+    margin: 1.5rem 0;
+    padding: 0.9rem 1.1rem 0.9rem 1.2rem;
+    border-left: 3px solid var(--sl-color-accent);
+    border-radius: 0 8px 8px 0;
+    background: color-mix(in srgb, var(--sl-color-accent) 7%, transparent);
+  }
+  .callout-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--sl-color-accent);
+    border: 1px solid var(--sl-color-accent);
+    border-radius: 4px;
+    padding: 0.05rem 0.45rem;
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.05em;
+  }
+  .callout-body :global(p) {
+    margin: 0.35rem 0;
+  }
+</style>

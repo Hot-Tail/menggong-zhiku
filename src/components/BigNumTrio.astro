@@ -1,0 +1,64 @@
+---
+// 大数字三联卡 v1（2026-12-10）：首屏数字锚定视觉化——通用组件，每篇深度文复用
+// 用法：<BigNumTrio items={[{value:"380",unit:"元/月",label:"蔚来 NOP+",sub:"仅订阅"},...]} />
+export interface Props {
+  items: { value: string; unit?: string; label: string; sub?: string }[];
+}
+const { items } = Astro.props;
+---
+<div class="bignum-trio">
+  {items.map((it) => (
+    <div class="bignum-cell">
+      <div class="bignum-line">
+        <span class="bignum-value">{it.value}</span>
+        {it.unit && <span class="bignum-unit">{it.unit}</span>}
+      </div>
+      <div class="bignum-label">{it.label}</div>
+      {it.sub && <div class="bignum-sub">{it.sub}</div>}
+    </div>
+  ))}
+</div>
+
+<style>
+  .bignum-trio {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0;
+  }
+  .bignum-cell {
+    flex: 1 1 30%;
+    min-width: 150px;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 8px;
+    text-align: center;
+  }
+  .bignum-line {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+  .bignum-value {
+    font-size: 2rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: var(--sl-color-accent);
+    letter-spacing: -0.02em;
+  }
+  .bignum-unit {
+    font-size: 0.85rem;
+    color: var(--sl-color-gray-3);
+  }
+  .bignum-label {
+    margin-top: 0.35rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .bignum-sub {
+    margin-top: 0.15rem;
+    font-size: 0.8125rem;
+    color: var(--sl-color-gray-3);
+  }
+</style>

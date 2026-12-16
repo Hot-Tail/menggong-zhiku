@@ -11,13 +11,13 @@ import noticeData from '../data/notice.json'; // 公告打底数据（构建时�
 const allDocs = await getCollection('docs');
 const pick = (dir: string, n = 3) =>
   allDocs
-    .filter((d) => d.id.startsWith(dir + '/') && d.id !== dir + '/index')
+    .filter((d) => d.id.startsWith(dir + '/') && d.id !== dir + '/index' && !d.data.draft)
     .slice(0, n);
 const radarPosts = pick('radar');
 const projectPosts = pick('projects');
 // 速览数字构建时同源动态计数（2026-12-05 audit 修复：替代硬编码，发文即自动更新）
 const countIn = (dir: string) =>
-  allDocs.filter((d) => d.id.startsWith(dir + '/') && d.id !== dir + '/index').length;
+  allDocs.filter((d) => d.id.startsWith(dir + '/') && d.id !== dir + '/index' && !d.data.draft).length;
 const radarCount = countIn('radar');
 const projectCount = countIn('projects');
 ---
@@ -59,7 +59,7 @@ const projectCount = countIn('projects');
       })();
     </script>
     <title>孟工智库</title>
-    <meta name="description" content="孟工智库——只发实测过的：AI 趋势关联分析、AI 切身实测项目、生活实感与纠偏。要想安逸先 AI。" />
+    <meta name="description" content="从业 18 年的 IT 工程师，实操过程与选型判断记录。" />
     <style>
       /* 色板 3.1 锁定版 · token 化（2026-12-05 audit 修复；暗色模式扩展位=在 :root 覆写即可，未实现） */
       :root {
@@ -255,7 +255,7 @@ const projectCount = countIn('projects');
 
     <div class="cards">
       <div class="card">
-        <h2><a href="/radar/">AI 雷达</a></h2>
+        <h2><a href="/radar/">信号简评</a></h2>
         {radarPosts.length > 0 && (
           <ul class="card-list">
             {radarPosts.map((p) => (
@@ -265,7 +265,7 @@ const projectCount = countIn('projects');
         )}
       </div>
       <div class="card">
-        <h2><a href="/projects/">AI 实测</a></h2>
+        <h2><a href="/projects/">改造实录</a></h2>
         {projectPosts.length > 0 && (
           <ul class="card-list">
             {projectPosts.map((p) => (
