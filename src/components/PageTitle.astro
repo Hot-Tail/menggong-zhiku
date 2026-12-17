@@ -1,0 +1,9 @@
+---
+/* PageTitle 覆写：H1 下渲染 frontmatter.description 作为页面导语（2026-12-17 孟工定「用导语配置」）。
+   取值路径与 Starlight 原版一致（Astro.locals.starlightRoute.entry.data）；无 description 的页面自动不渲染导语。
+   升级 Starlight 时回归本组件。 */
+const { title, description } = Astro.locals.starlightRoute.entry.data;
+---
+
+<h1 id="_top">{title}</h1>
+{description && <p class="sl-page-lead">{description}</p>}

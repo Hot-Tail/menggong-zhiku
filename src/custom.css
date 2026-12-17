@@ -89,14 +89,16 @@ nav.sidebar a[aria-current='page'] {
 /* 右栏目录链接与正文同色（2026-12-05 孟工批注：暗色下「概述」绿字突兀）：
    Starlight 目录当前节用 accent 绿高亮（aria-current），改为统一 muted 色，
    当前节仅加粗+提亮一档区分，不再异色；:visited 一并钉死防浏览器默认色穿透 */
-.right-sidebar :where(a),
-.right-sidebar :where(a):visited {
+/* 2026-12-16 右栏取消，目录已移入左导航树（.sl-toc-inline，见 ⑥ 段与 astro.config 注入脚本），
+   选择器由 .right-sidebar 迁移为 .sl-toc-inline，配色规则不变 */
+.sl-toc-inline :where(a),
+.sl-toc-inline :where(a):visited {
 	color: var(--sl-color-fg-muted);
 }
-.right-sidebar :where(a:hover) {
+.sl-toc-inline :where(a:hover) {
 	color: var(--sl-color-fg);
 }
-.right-sidebar :where(a[aria-current]) {
+.sl-toc-inline :where(a[aria-current]) {
 	color: var(--sl-color-fg);
 	font-weight: 600;
 }
@@ -146,7 +148,62 @@ body::before {
    astro.config customCss 数组（Starlight 内页）+ index.astro frontmatter import（首页自足页）；
    调参只改 watermark.css 一处。（@import 方案废弃：customCss 单文件处理不内联，12-06 实证内页丢失） */
 
-/* ④ 长文行宽收窄（2026-12-10 孟工拍板）：Starlight 默认 45rem→42rem（约 42 汉字/行，30-40 建议区间上沿） */
+/* ④ 布局（2026-12-16 孟工定，同日二修）：左右侧栏统一 12.5rem=200px；正文版心 60rem=960px
+   （右栏取消后孟工拍板铺开方案 A，51.375rem 原值系右栏存在时代定档） */
 :root {
-	--sl-content-width: 42rem;
+	--sl-content-width: 60rem;
+	--sl-sidebar-width: 12.5rem;
+}
+
+/* ⑤ 右栏取消 + 正文居中（2026-12-16 孟工定案：目录入左树，右栏整个取消）。
+   桌面（≥72rem）隐藏右栏容器（<72rem 不动，保住移动端 TOC 条）；main-pane 满幅
+   （源码 [data-has-sidebar][data-has-toc] 分支 width min() + margin auto 0 覆盖为满幅贴齐）；
+   标题面板容器居中（html 前缀提特异性，压过 Footer.astro 通栏方案的 margin-inline:0 清零）；
+   正文面板子元素定宽居中（width 定值防 flex 列 fit-content 收缩坑，12-05 实锤在案）。
+   Footer 破格右公式同步简化为基线 -pad-x（见 Footer.astro）。 */
+@media (min-width: 72rem) {
+	.right-sidebar-container {
+		display: none;
+	}
+	[data-has-sidebar][data-has-toc] .main-pane {
+		margin-inline: 0;
+		width: 100%;
+	}
+	html main > .content-panel:not(:last-child) > .sl-container {
+		margin-inline: auto;
+	}
+	main > .content-panel:last-child > .sl-container > :not(.beian-footer) {
+		width: min(calc(100% - 2rem), var(--sl-content-width));
+		margin-inline: auto;
+	}
+}
+
+/* ⑥ 左树页内目录容器（.sl-toc-inline，astro.config 注入脚本生成）：
+   视觉降一档（小字/缩进/muted）与导航树分层；summary 带原生收起箭头，details 默认展开 */
+.sl-toc-inline {
+	margin: 0.25rem 0 0.5rem 0.75rem;
+}
+.sl-toc-inline summary {
+	cursor: pointer;
+	font-size: 0.8125rem;
+	color: var(--sl-color-fg-muted);
+	padding: 0.2rem 0.5rem;
+	border-radius: 0.25rem;
+	width: fit-content;
+}
+.sl-toc-inline summary:hover {
+	color: var(--sl-color-fg);
+}
+.sl-toc-inline a {
+	font-size: 0.8125rem;
+	overflow-wrap: anywhere;
+}
+
+/* ⑥ 页面导语（Banner 覆写渲染 frontmatter.description，2026-12-17）
+   样式：标题下方灰字导语，亮暗两态取 Starlight 语义变量 */
+.sl-page-lead {
+	color: var(--sl-color-gray-60);
+	font-size: 1.0625rem;
+	line-height: 1.75;
+	margin: -0.25rem 0 1.75rem;
 }

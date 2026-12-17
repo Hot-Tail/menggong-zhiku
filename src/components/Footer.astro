@@ -142,15 +142,6 @@ import type { Props } from '@astrojs/starlight/props';
       margin-left: calc(-1 * (var(--sl-content-inline-start, 0px) + var(--sl-content-pad-x)));
     }
   }
-  @media (min-width: 72rem) {
-    .beian-footer {
-      margin-right: calc(
-        -1 *
-          (
-            var(--sl-content-pad-x) + var(--sl-sidebar-width) +
-              max((100vw - var(--sl-content-width) - 2 * var(--sl-sidebar-width)) / 2, 0px)
-          )
-      );
-    }
-  }
+  /* 2026-12-16 右栏取消、main-pane 满幅后：footer 右缘到视口只剩面板内边距，
+     72rem 旧公式（pad-x + sidebar + max 剩余/2）整条删除，回落基线 margin-inline -pad-x。 */
 </style>
