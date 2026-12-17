@@ -38,7 +38,7 @@ export default defineConfig({
 				ThemeSelect: './src/components/ThemeToggle.astro',
 			},
 			sidebar: [
-				{ label: '信号简评', items: [{ autogenerate: { directory: 'radar' } }] },
+				{ label: '热点判读', items: [{ autogenerate: { directory: 'radar' } }] },
 				{ label: '改造实录', items: [{ autogenerate: { directory: 'projects' } }] },
 			],
 		}),
